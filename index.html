@@ -4,12 +4,350 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Business Analyst — Process &amp; Requirements · GxP / CSV · Applied AI</title>
-<meta name="description" content="Portfolio of a business analyst: requirements engineering, BPMN 2.0 process analysis, GxP computerized system validation, and applied AI. Selected projects, measured results, experience.">
+<meta name="description" content="Portfolio of a business analyst: requirements engineering, BPMN 2.0 process analysis, GxP computerized system validation and applied AI. Experience in reverse chronological order, measured results, selected projects.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#03121a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2303121a'/%3E%3Cpath d='M6 22c4 0 5-12 9-12s5 12 11 12' fill='none' stroke='%2312d3bd' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='11' r='2.5' fill='%23b8f24a'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/styles.css">
+<style>
+:root{
+  --ink:#03121a; --ink2:#071c26; --surf:#0b2530; --surf2:#10303c; --line:#1b4453;
+  --teal:#12d3bd; --teal-d:#0a8f86; --cyan:#38bdf8; --lime:#b8f24a; --amber:#ffb020;
+  --magenta:#ff3d8b; --violet:#8b5cf6;
+  --ok:#3ddc97; --warn:#ffb020; --danger:#ff5566; --info:#4cc9f0;
+  --text:#e9f7f8; --muted:#9fb9c2; --cool:#7d99a3;
+  --accent:var(--teal); --accent2:var(--lime);
+  --r:16px; --r-sm:10px; --nav-h:68px;
+  --shadow:0 24px 60px -24px rgba(0,0,0,.75);
+  --sans:ui-sans-serif,system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono","Segoe UI Mono","Roboto Mono",Menlo,monospace;
+  --ease:cubic-bezier(.22,.68,0,1);
+}
+html[data-theme="cleanroom"]{--ink:#040f1c;--ink2:#08192b;--surf:#0c2338;--surf2:#123049;--line:#1d4a6b;--accent:#38bdf8;--accent2:#ffb020;--teal:#38bdf8;--teal-d:#1d7fb8;--lime:#ffb020}
+html[data-theme="culture"]{--ink:#12061a;--ink2:#1c0a26;--surf:#251033;--surf2:#321745;--line:#4d2364;--accent:#ff3d8b;--accent2:#8b5cf6;--teal:#ff3d8b;--teal-d:#c01f63;--lime:#8b5cf6;--cyan:#c084fc}
+html[data-theme="paper"]{--ink:#f4f1ea;--ink2:#eae5db;--surf:#fffdf8;--surf2:#f7f3ea;--line:#d8d0c2;--text:#12242b;--muted:#4e6570;--cool:#6b8189;--accent:#0a8f86;--accent2:#c2410c;--teal:#0a8f86;--teal-d:#066b64;--lime:#4d7c0f;--cyan:#0369a1;--amber:#b45309;--magenta:#be185d;--violet:#6d28d9;--ok:#15803d;--warn:#b45309;--danger:#b91c1c;--info:#0369a1;--shadow:0 20px 44px -22px rgba(18,36,43,.28)}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg,canvas{max-width:100%}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;margin:0 0 .5em;font-weight:750}
+h1{font-size:clamp(2.1rem,4.6vw,3.7rem)}
+h2{font-size:clamp(1.6rem,2.9vw,2.5rem)}
+h3{font-size:clamp(1.1rem,1.7vw,1.35rem)}
+p{margin:0 0 1em}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+b{font-weight:700}
+.mono{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cool)}
+.tiny{font-size:.66rem}
+.grad{background:linear-gradient(100deg,var(--teal),var(--cyan) 40%,var(--lime) 72%,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:1.06rem;color:var(--muted);max-width:62ch}
+:focus-visible{outline:2px solid var(--accent2);outline-offset:3px;border-radius:6px}
+.skip{position:fixed;left:12px;top:-60px;z-index:200;background:var(--accent);color:var(--ink);padding:10px 16px;border-radius:8px;font-weight:700;transition:top .2s}
+.skip:focus{top:12px}
+
+*{scrollbar-width:thin;scrollbar-color:var(--teal-d) var(--ink2)}
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-track{background:var(--ink2);border-left:1px solid var(--line)}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--teal-d),var(--accent));border:2px solid var(--ink2);border-radius:99px}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(var(--accent),var(--accent2))}
+::-webkit-scrollbar-corner{background:var(--ink2)}
+
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.bg__mesh{position:absolute;inset:0;
+  background:
+   radial-gradient(60% 50% at 12% 8%,rgba(18,211,189,.26),transparent 70%),
+   radial-gradient(50% 45% at 88% 12%,rgba(139,92,246,.22),transparent 70%),
+   radial-gradient(55% 50% at 70% 82%,rgba(255,61,139,.16),transparent 72%),
+   radial-gradient(45% 40% at 22% 78%,rgba(184,242,74,.13),transparent 70%),
+   linear-gradient(180deg,var(--ink),var(--ink2) 55%,var(--ink));
+  opacity:.9}
+.bg__aurora i{position:absolute;display:block;border-radius:50%;filter:blur(70px);opacity:.3;mix-blend-mode:screen}
+.bg__aurora .a1{width:46vw;height:46vw;left:-8vw;top:-6vw;background:radial-gradient(circle,var(--teal),transparent 65%);animation:drift1 26s var(--ease) infinite alternate}
+.bg__aurora .a2{width:38vw;height:38vw;right:-6vw;top:24vh;background:radial-gradient(circle,var(--cyan),transparent 65%);animation:drift2 32s var(--ease) infinite alternate}
+.bg__aurora .a3{width:34vw;height:34vw;left:32vw;bottom:-12vw;background:radial-gradient(circle,var(--magenta),transparent 65%);animation:drift3 38s var(--ease) infinite alternate}
+html[data-theme="paper"] .bg__aurora i{mix-blend-mode:multiply;opacity:.14}
+@keyframes drift1{to{transform:translate3d(9vw,7vh,0) scale(1.14)}}
+@keyframes drift2{to{transform:translate3d(-8vw,-6vh,0) scale(1.2)}}
+@keyframes drift3{to{transform:translate3d(6vw,-9vh,0) scale(1.1)}}
+.bg__grain{position:absolute;inset:0;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+.nav{position:fixed;inset:0 0 auto;z-index:90;backdrop-filter:blur(14px);background:rgba(3,18,26,.82);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+html[data-theme="paper"] .nav{background:rgba(244,241,234,.86)}
+.nav.is-stuck{box-shadow:0 14px 40px -20px rgba(0,0,0,.8)}
+.nav__progress{height:2px}
+.nav__progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--cyan),var(--lime),var(--amber))}
+.nav__inner{max-width:1320px;margin:0 auto;height:var(--nav-h);padding:0 22px;display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--text);flex:0 0 auto}
+.brand:hover{text-decoration:none}
+.brand__txt{display:flex;flex-direction:column;line-height:1.15}
+.brand__txt b{font-size:.9rem;letter-spacing:-.01em}
+.brand__txt em{font-family:var(--mono);font-style:normal;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cool)}
+.nav__links{display:flex;gap:2px;margin-left:auto}
+.nav__links a{position:relative;padding:9px 11px;border-radius:8px;font-size:.85rem;color:var(--muted);white-space:nowrap;transition:color .2s,background .2s}
+.nav__links a:hover{color:var(--text);background:var(--surf);text-decoration:none}
+.nav__links a.is-active{color:var(--text)}
+.nav__links a.is-active::after{content:"";position:absolute;left:11px;right:11px;bottom:3px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.nav__act{display:flex;align-items:center;gap:8px}
+.nav__burger{display:none;width:40px;height:36px;border:1px solid var(--line);border-radius:9px;background:var(--surf);cursor:pointer;padding:8px 9px;flex-direction:column;justify-content:space-between}
+.nav__burger i{display:block;height:2px;background:var(--text);border-radius:2px;transition:transform .25s,opacity .2s}
+.nav__burger[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav__burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.nav__burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:99px;font:inherit;font-size:.86rem;font-weight:650;cursor:pointer;border:1px solid transparent;transition:transform .18s var(--ease),box-shadow .25s,background .25s,border-color .25s;text-decoration:none}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn--solid{background:linear-gradient(120deg,var(--accent),var(--accent2));color:#04141a;box-shadow:0 10px 26px -12px rgba(18,211,189,.6)}
+.btn--ghost{background:var(--surf);border-color:var(--line);color:var(--text)}
+.btn--ghost:hover{border-color:var(--accent);background:var(--surf2)}
+.btn--lg{padding:13px 22px;font-size:.95rem}
+.btn--sm{padding:7px 12px;font-size:.78rem}
+.linklike{background:none;border:0;color:var(--accent);cursor:pointer;font:inherit;text-decoration:underline;padding:0}
+.chip{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;padding:4px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted);background:var(--surf)}
+.chip--ok{color:var(--ok);border-color:var(--ok)}
+.chip--warn{color:var(--warn);border-color:var(--warn)}
+.chip--info{color:var(--info);border-color:var(--info)}
+.chip--now{color:#04141a;border-color:transparent;background:linear-gradient(120deg,var(--accent),var(--accent2));font-weight:700}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent2);box-shadow:0 0 0 4px rgba(184,242,74,.22);display:inline-block}
+.eyebrow{display:flex;align-items:center;gap:9px;font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cool);margin:0 0 14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{font-family:var(--mono);font-size:.63rem;letter-spacing:.08em;padding:4px 8px;border-radius:6px;background:var(--surf2);border:1px solid var(--line);color:var(--muted)}
+.ticks{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}
+.ticks li{position:relative;padding-left:22px;color:var(--muted);font-size:.93rem}
+.ticks li::before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:9px;border-radius:2px;background:linear-gradient(135deg,var(--accent),var(--accent2));transform:rotate(45deg)}
+.ticks li b{color:var(--text)}
+
+section{max-width:1320px;margin:0 auto;padding:clamp(56px,8vw,110px) 22px;scroll-margin-top:calc(var(--nav-h) + 14px);position:relative}
+.sec__head{max-width:80ch;margin-bottom:34px}
+.sec__lede{color:var(--muted);font-size:1.02rem}
+.reveal{opacity:1;transform:none}
+html.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0ms)}
+html.js .reveal.is-in{opacity:1;transform:none}
+
+.hero{padding-top:calc(var(--nav-h) + clamp(40px,7vw,86px))}
+.hero__grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,54px);align-items:start}
+.hero__stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:30px 0 0}
+.hero__stats div{padding:14px 15px;border:1px solid var(--line);border-radius:var(--r-sm);background:linear-gradient(160deg,var(--surf),var(--ink2))}
+.hero__stats dt{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cool)}
+.hero__stats dd{margin:6px 0 0;font-size:1.5rem;font-weight:750;letter-spacing:-.02em}
+.hero__stats dd span{display:block;font-size:.66rem;font-family:var(--mono);letter-spacing:.1em;color:var(--accent);font-weight:500;margin-top:2px}
+.hero__cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.hero__panel{border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(170deg,var(--surf),var(--ink2));box-shadow:var(--shadow);overflow:hidden}
+.hero__panel header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.hero__panel footer{padding:12px 16px;border-top:1px solid var(--line);font-size:.66rem;font-family:var(--mono);color:var(--cool)}
+.ribbon{display:block;width:100%;height:auto;padding:8px 6px}
+.ribbon__nodes circle{fill:var(--ink);stroke:var(--accent);stroke-width:2.5}
+.ribbon__nodes text{fill:var(--muted);font-family:var(--mono);letter-spacing:.06em}
+.ribbon__flow{animation:flow 3.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-60}}
+.hero__marquee{margin-top:clamp(30px,5vw,58px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:11px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.hero__marquee div{display:flex;gap:34px;width:max-content;animation:slide 34s linear infinite;font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cool)}
+.hero__marquee span{display:inline-flex;gap:34px}
+.hero__marquee b{color:var(--accent);font-weight:500}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.lab__shell{display:grid;grid-template-columns:minmax(0,1fr) 306px;gap:18px;align-items:start}
+.lab__stage{border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(170deg,var(--surf),var(--ink2));box-shadow:var(--shadow);overflow:hidden}
+.lab__bar{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.lab__legend{display:flex;gap:14px;flex-wrap:wrap}
+.lab__legend i{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-style:normal}
+.lab__legend i s{width:16px;height:3px;border-radius:2px;text-decoration:none}
+.lab__hover{font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;color:var(--accent)}
+.lab__canvas{position:relative;height:clamp(300px,42vh,440px);padding:6px}
+.lab__canvas canvas{width:100%;height:100%;display:block;touch-action:pan-y}
+.lab__read{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:1px;background:var(--line);border-top:1px solid var(--line)}
+.lab__read div{background:var(--ink2);padding:11px 13px}
+.lab__read span{display:block;font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cool)}
+.lab__read b{display:block;font-size:1.12rem;margin-top:3px;font-variant-numeric:tabular-nums}
+.lab__read em{font-style:normal;font-size:.62rem;color:var(--muted);font-family:var(--mono)}
+.rail{position:sticky;top:calc(var(--nav-h) + 14px);max-height:calc(100vh - var(--nav-h) - 30px);overflow-y:auto;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(180deg,var(--surf),var(--ink2));padding:14px;display:grid;gap:11px;box-shadow:var(--shadow)}
+.rail__head{display:flex;justify-content:space-between;align-items:center;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.rail__hint{font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;color:var(--ok);display:inline-flex;align-items:center;gap:6px}
+.rail__hint::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ok);animation:pulse 1.9s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.ctl{display:grid;gap:6px}
+.ctl>span{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;gap:8px}
+.ctl>span b{color:var(--accent);font-variant-numeric:tabular-nums}
+.ctl--row{grid-template-columns:1fr auto;align-items:center}
+.ctl--row>span{justify-content:flex-start}
+select,input[type=search]{width:100%;padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--ink2);color:var(--text);font:inherit;font-size:.84rem}
+select:hover{border-color:var(--accent)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:22px;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:5px;border-radius:99px;background:linear-gradient(90deg,var(--teal-d),var(--line))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:17px;height:17px;margin-top:-6px;border-radius:50%;background:linear-gradient(140deg,var(--accent),var(--accent2));border:2px solid var(--ink);box-shadow:0 0 0 3px rgba(18,211,189,.22)}
+input[type=range]::-moz-range-track{height:5px;border-radius:99px;background:var(--line)}
+input[type=range]::-moz-range-thumb{width:15px;height:15px;border:2px solid var(--ink);border-radius:50%;background:var(--accent)}
+.ctl input[type=checkbox]{position:absolute;opacity:0;width:0;height:0}
+.switch{width:42px;height:23px;border-radius:99px;background:var(--line);border:1px solid var(--line);position:relative;transition:background .22s;cursor:pointer}
+.switch::after{content:"";position:absolute;top:2px;left:2px;width:17px;height:17px;border-radius:50%;background:var(--cool);transition:transform .22s var(--ease),background .22s}
+input[type=checkbox]:checked+.switch{background:var(--teal-d)}
+input[type=checkbox]:checked+.switch::after{transform:translateX(19px);background:var(--accent2)}
+input[type=checkbox]:focus-visible+.switch{outline:2px solid var(--accent2);outline-offset:3px}
+.stepper{display:grid;grid-template-columns:34px 1fr 34px;gap:6px;align-items:center}
+.stepper button{height:32px;border-radius:8px;border:1px solid var(--line);background:var(--ink2);color:var(--text);font-size:1rem;cursor:pointer}
+.stepper button:hover{border-color:var(--accent);color:var(--accent)}
+.stepper output{text-align:center;font-size:.72rem;letter-spacing:.06em}
+.rail__acts{display:grid;grid-template-columns:1fr 1fr;gap:7px;padding-top:10px;border-top:1px solid var(--line)}
+.rail__acts .btn{justify-content:center;padding:9px 8px;font-size:.76rem}
+.rail__note{text-align:center;font-size:.56rem;letter-spacing:.08em;margin:0;font-family:var(--mono);color:var(--cool)}
+
+.toolbar{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:20px;padding:12px;border:1px solid var(--line);border-radius:var(--r);background:var(--surf)}
+.toolbar__filters{display:flex;gap:7px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border-radius:99px;border:1px solid var(--line);background:var(--ink2);color:var(--muted);font:inherit;font-size:.8rem;cursor:pointer;transition:.2s}
+.pill b{font-family:var(--mono);font-size:.66rem;color:var(--cool)}
+.pill:hover{color:var(--text);border-color:var(--accent)}
+.pill.is-on{background:var(--surf2);color:var(--text);border-color:var(--accent)}
+.pill.is-on b{color:var(--accent2)}
+.toolbar__right{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.search{display:flex;align-items:center;gap:8px;padding:0 12px;border:1px solid var(--line);border-radius:99px;background:var(--ink2);color:var(--cool)}
+.search input{border:0;background:transparent;padding:9px 0;width:210px;border-radius:0}
+.search:focus-within{border-color:var(--accent)}
+.sortlab{display:flex;align-items:center;gap:8px}
+.sortlab select{width:auto;padding:8px 10px;border-radius:99px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{position:relative;text-align:left;display:flex;flex-direction:column;gap:10px;padding:18px;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(165deg,var(--surf),var(--ink2));color:var(--text);font:inherit;cursor:pointer;overflow:hidden;transition:transform .25s var(--ease),border-color .25s,box-shadow .25s}
+.card::before{content:"";position:absolute;inset:0 auto auto 0;width:100%;height:3px;background:linear-gradient(90deg,var(--c1),var(--c2));opacity:.85}
+.card:hover{transform:translateY(-4px);border-color:var(--c1);box-shadow:0 22px 44px -26px rgba(0,0,0,.7)}
+.card h3{margin:0;font-size:1.08rem}
+.card__role{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--c1)}
+.card p{margin:0;color:var(--muted);font-size:.9rem}
+.card__foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:10px;border-top:1px solid var(--line)}
+.card__more{font-family:var(--mono);font-size:.63rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.empty{text-align:center;color:var(--muted);padding:34px}
+.fallback{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fallback li{border:1px solid var(--line);border-radius:var(--r);padding:16px;background:var(--surf)}
+.fallback b{display:block;margin-bottom:4px}
+.fallback span{color:var(--muted);font-size:.92rem}
+
+.results__grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:20px;align-items:start}
+.results__chart,.decision,.tbl{border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(170deg,var(--surf),var(--ink2))}
+.results__chart{padding:16px}
+.metricbar{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}
+.barchart svg{display:block;width:100%;height:auto;overflow:visible}
+.barchart text{font-family:var(--mono);fill:var(--muted)}
+.results__side{display:grid;gap:16px}
+.decision{padding:18px}
+.decision h3{margin:10px 0 8px}
+.decision p{color:var(--muted);font-size:.93rem}
+.tbl{width:100%;border-collapse:collapse;overflow:hidden;font-size:.86rem}
+.tbl caption{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cool)}
+.tbl th,.tbl td{padding:9px 12px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.tbl thead th{font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--cool)}
+.tbl tbody th{text-align:left;font-weight:600;color:var(--text)}
+.tbl tbody tr:last-child td,.tbl tbody tr:last-child th{border-bottom:0}
+.tbl tbody tr:hover{background:var(--surf2)}
+.tbl .is-pick th{color:var(--ok)}
+.tbl .chip{margin-left:6px}
+
+.exp__grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);align-items:start}
+.exp__sticky{position:sticky;top:calc(var(--nav-h) + 24px);display:grid;gap:18px}
+.audit{border:1px solid var(--line);border-radius:var(--r);padding:16px;background:var(--surf)}
+.audit ol{margin:12px 0 0;padding-left:20px;display:grid;gap:9px;color:var(--muted);font-size:.9rem}
+.audit b{color:var(--text)}
+.axis{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px;border:1px dashed var(--line);border-radius:var(--r-sm);background:var(--surf);font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cool)}
+.axis b{color:var(--accent)}
+.axis i{flex:1;height:2px;min-width:28px;border-radius:2px;background:linear-gradient(90deg,var(--teal),var(--cyan),var(--magenta));font-style:normal}
+.timeline{list-style:none;margin:0;padding:0 0 0 26px;position:relative;display:grid;gap:16px}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--teal),var(--cyan),var(--magenta),transparent)}
+.tl{position:relative;border:1px solid var(--line);border-radius:var(--r);padding:18px;background:linear-gradient(165deg,var(--surf),var(--ink2))}
+.tl::before{content:"";position:absolute;left:-26px;top:24px;width:13px;height:13px;border-radius:50%;background:var(--ink);border:3px solid var(--accent)}
+.tl--now{border-color:var(--teal);box-shadow:0 0 0 1px rgba(18,211,189,.18),0 22px 50px -30px rgba(18,211,189,.5)}
+.tl--now::before{border-color:var(--lime);box-shadow:0 0 0 5px rgba(184,242,74,.18)}
+.tl__meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:9px}
+.tl__period{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;color:var(--text);padding:4px 10px;border-radius:99px;background:var(--surf2);border:1px solid var(--line)}
+.tl__rank{font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;color:var(--cool)}
+.tl p{color:var(--muted);font-size:.94rem;margin:0}
+.tl h3 small{display:block;font-size:.72rem;font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--cool);font-weight:500;margin-top:6px}
+
+.caps__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:16px}
+.cap{border:1px solid var(--line);border-radius:var(--r);padding:18px;background:linear-gradient(170deg,var(--surf),var(--ink2));position:relative;overflow:hidden}
+.cap__no{font-family:var(--mono);font-size:2.4rem;font-weight:700;color:var(--c1);opacity:.3;position:absolute;right:12px;top:2px;line-height:1}
+.cap h3{font-size:1.02rem;margin-bottom:8px}
+.cap ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.cap li{font-size:.88rem;color:var(--muted);padding-left:15px;position:relative}
+.cap li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--c1)}
+
+.research{padding-top:0}
+.research__card{border:1px solid var(--info);border-radius:var(--r);padding:clamp(20px,3vw,32px);background:linear-gradient(120deg,var(--surf),var(--ink2))}
+.research__card p{color:var(--muted);max-width:80ch}
+.contact__card{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(20px,3vw,40px);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3.4vw,40px);background:linear-gradient(140deg,var(--surf),var(--ink2) 70%);box-shadow:var(--shadow)}
+.contact__acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.contact__facts{list-style:none;margin:0;padding:0;display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden;align-self:start}
+.contact__facts li{background:var(--ink2);padding:11px 13px;display:grid;gap:3px}
+.contact__facts span{font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cool)}
+.contact__facts b{font-size:.86rem}
+.foot{border-top:1px solid var(--line);background:var(--ink2)}
+.foot__in{max-width:1320px;margin:0 auto;padding:26px 22px;display:grid;gap:10px}
+.foot p{margin:0;font-family:var(--mono);font-size:.66rem;line-height:1.7;color:var(--cool);max-width:110ch}
+.foot b{color:var(--muted)}
+
+.drawer{position:fixed;inset:0;z-index:120}
+.drawer[hidden]{display:none}
+.drawer__scrim{position:absolute;inset:0;background:rgba(3,18,26,.72);backdrop-filter:blur(6px);animation:fade .25s var(--ease)}
+.drawer__panel{position:absolute;right:0;top:0;bottom:0;width:min(560px,100%);background:linear-gradient(180deg,var(--surf),var(--ink2));border-left:1px solid var(--line);display:flex;flex-direction:column;box-shadow:-30px 0 70px -30px rgba(0,0,0,.85);animation:slidein .32s var(--ease)}
+@keyframes fade{from{opacity:0}}
+@keyframes slidein{from{transform:translateX(30px);opacity:.4}}
+.drawer__head{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;padding:18px;border-bottom:1px solid var(--line)}
+.drawer__head h2{font-size:1.28rem;margin:6px 0 0}
+.iconbtn{width:36px;height:36px;flex:0 0 auto;border-radius:9px;border:1px solid var(--line);background:var(--ink2);color:var(--text);cursor:pointer;font-size:.9rem}
+.iconbtn:hover{border-color:var(--danger);color:var(--danger)}
+.drawer__body{padding:18px;overflow-y:auto;display:grid;gap:16px}
+.dsec h4{margin:0 0 7px;font-family:var(--mono);font-size:.63rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.dsec p{margin:0;color:var(--muted);font-size:.93rem}
+.dsec ul{margin:0;padding-left:18px;color:var(--muted);font-size:.92rem;display:grid;gap:6px}
+.dlinks{display:flex;gap:9px;flex-wrap:wrap}
+.dkv{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden}
+.dkv div{background:var(--ink2);padding:10px 12px;display:flex;justify-content:space-between;gap:12px;font-size:.85rem}
+.dkv span{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cool)}
+.dkv b{text-align:right}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,26px);z-index:150;padding:12px 20px;border-radius:99px;background:var(--surf2);border:1px solid var(--accent);color:var(--text);font-size:.86rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s var(--ease)}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1180px){.nav__cv{display:none}.nav__links a{padding:9px 8px;font-size:.8rem}}
+@media (max-width:1040px){
+  .hero__grid,.results__grid,.exp__grid,.contact__card{grid-template-columns:1fr}
+  .lab__shell{grid-template-columns:1fr}
+  .rail{position:static;max-height:none;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));align-items:end}
+  .rail__head,.rail__acts,.rail__note{grid-column:1/-1}
+  .rail__acts{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+  .exp__sticky{position:static}
+}
+@media (max-width:860px){
+  .nav__burger{display:flex}
+  .nav__links{position:fixed;left:12px;right:12px;top:calc(var(--nav-h) + 8px);flex-direction:column;gap:4px;padding:12px;border:1px solid var(--line);border-radius:var(--r);background:var(--surf);box-shadow:var(--shadow);max-height:0;overflow:hidden;opacity:0;pointer-events:none;transition:max-height .3s var(--ease),opacity .25s}
+  .nav__links.is-open{max-height:70vh;overflow-y:auto;opacity:1;pointer-events:auto}
+  .nav__links a{padding:12px}
+  .nav__links a.is-active::after{left:12px;right:auto;width:3px;top:10px;bottom:10px;height:auto}
+  .brand__txt em{display:none}
+  .hero__stats{grid-template-columns:1fr 1fr}
+  .search input{width:100%}
+  .search{flex:1 1 180px}
+  .toolbar__right{width:100%}
+}
+@media (max-width:560px){
+  section{padding-left:16px;padding-right:16px}
+  .nav__inner{padding:0 14px;gap:10px}
+  .nav__act .btn--solid{padding:9px 12px;font-size:.78rem}
+  .cards{grid-template-columns:1fr}
+  .lab__canvas{height:300px}
+  .tbl{font-size:.78rem}
+  .tbl th,.tbl td{padding:8px 7px}
+  .drawer__panel{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  html.js .reveal{opacity:1;transform:none}
+}
+@media print{
+  .bg,.nav,.rail,.toolbar,.drawer,.toast,.hero__marquee{display:none!important}
+  body{background:#fff;color:#000}
+  section{padding:18px 0;break-inside:avoid}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,7 +369,6 @@
       </svg>
       <span class="brand__txt"><b>Process &amp; Requirements</b><em>Business Analyst · GxP · Applied AI</em></span>
     </a>
-
     <nav class="nav__links" id="navLinks" aria-label="Sections">
       <a href="#top" data-nav="top">Overview</a>
       <a href="#lab" data-nav="lab">Forecast&nbsp;Lab</a>
@@ -41,10 +378,9 @@
       <a href="#capabilities" data-nav="capabilities">Capabilities</a>
       <a href="#contact" data-nav="contact">Contact</a>
     </nav>
-
     <div class="nav__act">
-      <a class="btn btn--ghost nav__cv" href="#work">Selected work</a>
-      <a class="btn btn--solid" href="https://www.linkedin.com/in/dmitrii-kadakin" target="_blank" rel="noopener noreferrer">LinkedIn<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M9 3H4.5M9 3v4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+      <a class="btn btn--ghost nav__cv" href="#experience">Experience</a>
+      <a class="btn btn--solid" href="https://www.linkedin.com/in/dmitrii-kadakin" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <button class="nav__burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle sections menu"><i></i><i></i><i></i></button>
     </div>
   </div>
@@ -52,27 +388,23 @@
 
 <main id="main">
 
-  <!-- ══════════ HERO ══════════ -->
   <section class="hero" id="top" data-sec="top">
     <div class="hero__grid">
       <div class="hero__copy">
         <p class="eyebrow reveal" style="--d:0ms"><i class="dot"></i>Portfolio · remote from Russia · MSK / CET overlap</p>
         <h1 class="reveal" style="--d:70ms">I turn regulated processes into <span class="grad">requirements that ship</span> — and measure the effect in money.</h1>
-        <p class="lede reveal" style="--d:140ms">Business analyst with <b>7.5 years</b> in GMP-regulated pharmaceutical manufacturing and <b>3 years</b> of IT business analysis in e-commerce logistics and retail IT. Requirements → BPMN 2.0 → user stories → acceptance criteria → measured outcome. MSc in Applied AI in progress.</p>
-
+        <p class="lede reveal" style="--d:140ms">Business analyst with <b>3 years</b> of IT business analysis (Globit, Ozon) and <b>7.5 years</b> in GMP-regulated pharmaceutical manufacturing (Novo Nordisk). Requirements → BPMN 2.0 → user stories → acceptance criteria → measured outcome. MSc in Applied AI in progress.</p>
         <div class="hero__cta reveal" style="--d:210ms">
-          <a class="btn btn--solid btn--lg" href="#work">Explore the work</a>
+          <a class="btn btn--solid btn--lg" href="#experience">Read the experience</a>
           <a class="btn btn--ghost btn--lg" href="#lab">Open Forecast Lab</a>
         </div>
-
         <dl class="hero__stats reveal" style="--d:280ms">
           <div><dt>EBITDA loss prevented</dt><dd>≈51.8<span>M ₽ / year</span></dd></div>
-          <div><dt>Manual operations cut</dt><dd>95<span>%</span></dd></div>
+          <div><dt>Business requests handled</dt><dd>61<span>+ at Globit</span></dd></div>
           <div><dt>Batch prep time</dt><dd>14→6<span>hours</span></dd></div>
           <div><dt>Models benchmarked</dt><dd>11<span>+ 3 anomaly methods</span></dd></div>
         </dl>
       </div>
-
       <aside class="hero__panel reveal" style="--d:200ms" aria-label="Process ribbon">
         <header><span class="mono">PROCESS RIBBON</span><span class="chip chip--ok">AS-IS → TO-BE</span></header>
         <svg class="ribbon" viewBox="0 0 420 300" role="img" aria-label="From verbal concept to validated requirements: discovery, AS-IS model, gap analysis, TO-BE model, requirements, acceptance, measured effect">
@@ -82,7 +414,7 @@
             </linearGradient>
             <filter id="rsoft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
           </defs>
-          <path id="ribbonPath" d="M40 40 C 150 40 150 100 260 100 S 370 160 260 160 S 150 220 260 220 S 380 260 380 268" fill="none" stroke="url(#rg)" stroke-width="16" stroke-linecap="round" opacity=".22" filter="url(#rsoft)"/>
+          <path d="M40 40 C 150 40 150 100 260 100 S 370 160 260 160 S 150 220 260 220 S 380 260 380 268" fill="none" stroke="url(#rg)" stroke-width="16" stroke-linecap="round" opacity=".22" filter="url(#rsoft)"/>
           <path d="M40 40 C 150 40 150 100 260 100 S 370 160 260 160 S 150 220 260 220 S 380 260 380 268" fill="none" stroke="url(#rg)" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 9" class="ribbon__flow"/>
           <g class="ribbon__nodes" font-size="10.5">
             <g><circle cx="40" cy="40" r="7"/><text x="56" y="44">Discovery · stakeholder intent</text></g>
@@ -92,36 +424,33 @@
             <g><circle cx="380" cy="268" r="7"/><text x="238" y="288">Acceptance · measured effect</text></g>
           </g>
         </svg>
-        <footer class="mono">GxP discipline applied to product work: traceable, reviewable, testable.</footer>
+        <footer>GxP discipline applied to product work: traceable, reviewable, testable.</footer>
       </aside>
     </div>
     <div class="hero__marquee" aria-hidden="true"><div id="marquee"></div></div>
   </section>
 
-  <!-- ══════════ FORECAST LAB ══════════ -->
   <section class="lab" id="lab" data-sec="lab">
     <div class="sec__head">
       <p class="eyebrow"><i class="dot"></i>Interactive · steer the analysis</p>
       <h2>Forecast Lab</h2>
-      <p class="sec__lede">A live sandbox in the shape of my coursework: a daily-seasonal water-quality series, a 24-step horizon, rolling-origin validation and four forecasting strategies. Move any control — the chart, the residuals and the error metrics recompute immediately. <b>Synthetic data and illustrative models.</b> The real measured coursework results are in <a href="#results">Results</a>.</p>
+      <p class="sec__lede">A live sandbox in the shape of my coursework: a daily-seasonal water-quality series, a 24-step horizon, rolling-origin validation and four forecasting strategies. Move any control — the chart and the error metrics recompute immediately. <b>Synthetic data and illustrative models.</b> The real measured coursework results are in <a href="#results">Results</a>.</p>
     </div>
-
     <div class="lab__shell">
       <div class="lab__stage">
         <div class="lab__bar">
           <div class="lab__legend" id="labLegend"></div>
-          <div class="lab__hover mono" id="labHover">hover the chart to inspect a point</div>
+          <div class="lab__hover" id="labHover">hover the chart to inspect a point</div>
         </div>
         <div class="lab__canvas" id="labWrap">
           <canvas id="labCanvas" role="img" aria-label="Time series chart: observed history, held-out actual continuation, model forecast with uncertainty band and flagged anomalies"></canvas>
-          <noscript><p class="noscript">The interactive chart needs JavaScript. All measured results remain readable in the Results table below.</p></noscript>
         </div>
-        <div class="lab__read" id="labRead"></div>
+        <div class="lab__read" id="labRead">
+          <div><span>Status</span><b>—</b><em>enable JavaScript for the live lab</em></div>
+        </div>
       </div>
-
       <form class="rail" id="rail" aria-label="Forecast controls">
         <header class="rail__head"><span class="mono">CONTROL RAIL</span><span class="rail__hint">live</span></header>
-
         <label class="ctl"><span>Model</span>
           <select id="cModel">
             <option value="naive">Seasonal naive (baseline)</option>
@@ -130,7 +459,6 @@
             <option value="ensemble" selected>Blend of statistical + ML</option>
           </select>
         </label>
-
         <label class="ctl"><span>Horizon <b id="vHorizon">24</b> h</span><input id="cHorizon" type="range" min="6" max="48" step="1" value="24"></label>
         <label class="ctl"><span>History <b id="vHours">336</b> h</span><input id="cHours" type="range" min="168" max="672" step="24" value="336"></label>
         <label class="ctl"><span>Daily amplitude <b id="vAmp">1.10</b></span><input id="cAmp" type="range" min="0.2" max="2.4" step="0.05" value="1.1"></label>
@@ -140,10 +468,8 @@
         <label class="ctl"><span>Anomaly threshold <b id="vAnom">2.6</b> × MAD</span><input id="cAnom" type="range" min="1.5" max="5" step="0.1" value="2.6"></label>
         <label class="ctl"><span>Blend weight <b id="vSmooth">0.35</b> → ML</span><input id="cSmooth" type="range" min="0" max="1" step="0.05" value="0.35"></label>
         <label class="ctl"><span>Reveal speed <b id="vSpeed">1.0</b>×</span><input id="cSpeed" type="range" min="0.2" max="3" step="0.1" value="1"></label>
-
         <label class="ctl ctl--row"><span>Grid &amp; guides</span><input id="cGrid" type="checkbox" checked><i class="switch"></i></label>
         <label class="ctl ctl--row"><span>Anomaly markers</span><input id="cAnomShow" type="checkbox" checked><i class="switch"></i></label>
-
         <label class="ctl"><span>Palette</span>
           <select id="cTheme">
             <option value="assay" selected>Assay · petrol &amp; lime</option>
@@ -152,31 +478,27 @@
             <option value="paper">Paper · light clinical</option>
           </select>
         </label>
-
         <label class="ctl"><span>Seed</span>
           <div class="stepper"><button type="button" id="seedDown" aria-label="Previous seed">−</button><output id="vSeed" class="mono">20260424</output><button type="button" id="seedUp" aria-label="Next seed">+</button></div>
         </label>
-
         <div class="rail__acts">
           <button type="button" class="btn btn--solid" id="btnRandom">Randomize</button>
           <button type="button" class="btn btn--ghost" id="btnReset">Reset</button>
           <button type="button" class="btn btn--ghost" id="btnCsv">Export CSV</button>
           <button type="button" class="btn btn--ghost" id="btnSvg">Download SVG</button>
         </div>
-        <p class="rail__note mono">Saved locally · nothing leaves your browser.</p>
+        <p class="rail__note">Saved locally · nothing leaves your browser.</p>
       </form>
     </div>
   </section>
 
-  <!-- ══════════ WORK ══════════ -->
   <section class="work" id="work" data-sec="work">
     <div class="sec__head">
       <p class="eyebrow"><i class="dot"></i>Selected work</p>
       <h2>Projects, with the contribution stated plainly</h2>
       <p class="sec__lede">Product prototypes, analytical work and team projects. Every card states what I actually did, what the artefact is, and where it stops being production-grade. Team repositories belong to teammates and are linked, never copied.</p>
     </div>
-
-    <div class="toolbar" role="search">
+    <div class="toolbar" id="toolbar" hidden>
       <div class="toolbar__filters" id="filters" role="group" aria-label="Filter by kind">
         <button class="pill is-on" data-filter="all">All <b id="nAll">0</b></button>
         <button class="pill" data-filter="product">Product &amp; AI <b id="nProduct">0</b></button>
@@ -196,32 +518,30 @@
         <button class="btn btn--ghost btn--sm" id="saveView">Save view</button>
       </div>
     </div>
-
     <div class="cards" id="cards"></div>
+    <ul class="fallback" id="workFallback">
+      <li><b>AI Trip Planner — first working prototype</b><span>Sole author of the prototype stage: FastAPI backend, React frontend, YandexGPT chat assistant, 2GIS map and walking routes, greedy stop ordering. <a href="https://github.com/Ad1ferous/ai-trip-planner-prototype" target="_blank" rel="noopener noreferrer">Repository</a></span></li>
+      <li><b>Dissolved oxygen — 24-hour forecasting</b><span>Eleven models compared on identical rolling-origin windows; AutoARIMA chosen for the pipeline. <a href="https://github.com/Ad1ferous/time-series-analysis" target="_blank" rel="noopener noreferrer">Repository</a></span></li>
+      <li><b>Fraud detection with XAI and an LLM explanation layer</b><span>Initiator; first pass through the staged assignments across all four roles, then handed on to teammates. <a href="https://github.com/SamDerden/Fraud_Detection_with-XAI_and_LLM" target="_blank" rel="noopener noreferrer">Maintained version</a></span></li>
+      <li><b>Speech sentiment service for Telegram</b><span>ASR model selection and server-side recognition, dataset selection, EDA, end-to-end testing. <a href="https://github.com/SamDerden/SpeechSense" target="_blank" rel="noopener noreferrer">Team repository</a></span></li>
+      <li><b>Regional career-guidance platform</b><span>UX research and systems analysis in a cross-functional product team. <a href="https://github.com/SamDerden/vector_prof" target="_blank" rel="noopener noreferrer">Team repository</a></span></li>
+      <li><b>Automated retraining, AutoML and A/B testing</b><span>Coursework, under review. <a href="https://github.com/Ad1ferous/ml_retrain_hw" target="_blank" rel="noopener noreferrer">Repository</a></span></li>
+      <li><b>Model monitoring and risk management</b><span>Coursework, under review. <a href="https://github.com/Ad1ferous/-ml-monitoring-hw" target="_blank" rel="noopener noreferrer">Repository</a></span></li>
+      <li><b>Fitness tracker module — OOP practice</b><span>Yandex Practicum coursework. <a href="https://github.com/Ad1ferous/python-oop-fitness-tracker" target="_blank" rel="noopener noreferrer">Repository</a></span></li>
+      <li><b>Django blog — learning project</b><span>Yandex Practicum coursework. <a href="https://github.com/Ad1ferous/django-blog" target="_blank" rel="noopener noreferrer">Repository</a></span></li>
+    </ul>
     <p class="empty" id="empty" hidden>Nothing matches that filter. <button class="linklike" id="clearFilters">Clear filters</button></p>
-    <noscript>
-      <ul class="noscript-list">
-        <li><b>AI Trip Planner — first working prototype.</b> Sole author of the prototype stage: FastAPI backend, React frontend, YandexGPT chat assistant, 2GIS map and walking routes, greedy stop ordering.</li>
-        <li><b>Dissolved oxygen forecasting.</b> 11 models compared on identical rolling-origin windows; AutoARIMA chosen for the pipeline.</li>
-        <li><b>Fraud detection with XAI and an LLM layer.</b> Initiator; first pass through the staged assignments across all four roles.</li>
-        <li><b>Telegram speech sentiment service.</b> ASR model selection and server-side recognition, EDA, end-to-end testing.</li>
-        <li><b>Regional career-guidance platform.</b> UX research and systems analysis in a cross-functional team.</li>
-        <li><b>Python OOP and Django coursework.</b> Yandex Practicum fundamentals.</li>
-      </ul>
-    </noscript>
   </section>
 
-  <!-- ══════════ RESULTS ══════════ -->
   <section class="results" id="results" data-sec="results">
     <div class="sec__head">
       <p class="eyebrow"><i class="dot"></i>Measured · not simulated</p>
       <h2>Real coursework results, and the decision behind them</h2>
       <p class="sec__lede">Dissolved oxygen, 24-hour horizon, public Brisbane water-quality dataset resampled to hourly means, last 2 000 observations (~83 days). Every model trained and scored on identical rolling-origin windows (<span class="mono">n_windows=3, step_size=24</span>).</p>
     </div>
-
     <div class="results__grid">
       <div class="results__chart">
-        <div class="metricbar" id="metricbar" role="group" aria-label="Choose metric">
+        <div class="metricbar" id="metricbar" role="group" aria-label="Choose metric" hidden>
           <button class="pill is-on" data-metric="rmse">RMSE</button>
           <button class="pill" data-metric="mae">MAE</button>
           <button class="pill" data-metric="mape">MAPE %</button>
@@ -230,7 +550,6 @@
         <div id="barChart" class="barchart"></div>
         <p class="mono tiny">Lower is better. Patterns and direct labels keep the six series separable without relying on colour alone.</p>
       </div>
-
       <div class="results__side">
         <div class="decision">
           <span class="chip chip--warn">DECISION</span>
@@ -244,7 +563,7 @@
           </ul>
         </div>
         <table class="tbl">
-          <caption class="mono">MODEL COMPARISON · SOURCE: COURSEWORK REPORT</caption>
+          <caption>MODEL COMPARISON · SOURCE: COURSEWORK REPORT</caption>
           <thead><tr><th>Model</th><th>RMSE</th><th>MAE</th><th>MAPE %</th><th>sMAPE %</th></tr></thead>
           <tbody>
             <tr><th>RandomForest</th><td>0.3813</td><td>0.2968</td><td>4.21</td><td>4.17</td></tr>
@@ -259,14 +578,17 @@
     </div>
   </section>
 
-  <!-- ══════════ EXPERIENCE ══════════ -->
   <section class="exp" id="experience" data-sec="experience">
     <div class="sec__head">
-      <p class="eyebrow"><i class="dot"></i>Experience</p>
+      <p class="eyebrow"><i class="dot"></i>Experience · most recent first</p>
       <h2>Where the discipline comes from</h2>
+      <p class="sec__lede">Reverse chronological order: the current role at the top, earlier roles below. Each entry carries its exact period, so the sequence reads without guessing.</p>
     </div>
     <div class="exp__grid">
       <aside class="exp__sticky">
+        <div class="axis" aria-label="Chronological direction">
+          <span>Newest</span><b>2026</b><i></i><b>2016</b><span>Oldest</span>
+        </div>
         <p class="lede">Seven and a half years of GMP manufacturing taught me the habit that product teams pay for: nothing is “done” until it is specified, traceable, reviewed and its effect is measured.</p>
         <div class="audit">
           <span class="mono">AUDIT TRAIL</span>
@@ -281,62 +603,99 @@
       </aside>
 
       <ol class="timeline">
+        <li class="tl tl--now reveal">
+          <div class="tl__meta">
+            <span class="tl__period">Sep 2025 — Dec 2026</span>
+            <span class="chip chip--now">Most recent</span>
+            <span class="chip">Retail IT · B2B · AI</span>
+            <span class="tl__rank">01 / 04</span>
+          </div>
+          <h3>Globit — business process analyst &amp; designer<small>IT partner of Globus retail · Moscow, remote from Kaluga</small></h3>
+          <p>Process analysis and design for retail IT: SAP landscape, B2B, e-commerce and AI initiatives. Requirements, process architecture and adoption of AI tooling inside the department.</p>
+          <ul class="ticks">
+            <li>Handled <b>61+ business requests</b> across SAP FI / Retail / ERP / PMR, EDI, electronic waybills, product marking, cashier payments, BI and marketplaces — delivering AS-IS / TO-BE models, requirements and prototypes</li>
+            <li>B2B credit management: business concept, <b>25 user stories</b> (up to 20 pages each), use cases and Figma prototypes; end-to-end process model across CRM B2B, SAP Retail / FI, WMS and microservices</li>
+            <li>Built <b>20 AS-IS / TO-BE models</b> for AI initiatives (speech analytics, automated outbound calls) and maintained the process architecture in BPMN Storm</li>
+            <li>Quantified approval rework: <b>837 comments</b>, <b>44 repeat iterations</b>, <b>3.5×</b> growth after a scope change (4.6 → 16.1 iterations per document); proposed SLA and role-boundary fixes</li>
+            <li>Audited B2B processes into a prioritised problem / risk register with effect estimates; interviewed procurement staff for re-engineering</li>
+            <li>AI ambassador: trained <b>13 colleagues</b>, built a <b>~30-prompt library</b> on Power Apps (pilot proposed company-wide); classified <b>200 stakeholder comments</b> with a locally deployed LLM, verified by manual recount (60.0 / 19.5 / 20.5%)</li>
+            <li>Cut primary data collection and processing for business requests by <b>2–3×</b></li>
+          </ul>
+          <div class="tags"><span>BPMN 2.0</span><span>BPMN Storm</span><span>SAP</span><span>User Stories</span><span>Figma</span><span>Power Apps</span><span>Local LLM</span><span>KPI</span></div>
+        </li>
+
         <li class="tl reveal">
-          <div class="tl__meta"><span class="mono">3 YEARS · IT BUSINESS ANALYSIS</span><span class="chip">E-commerce logistics</span></div>
-          <h3>Ozon — logistics quality</h3>
+          <div class="tl__meta">
+            <span class="tl__period">Mar 2024 — Aug 2025</span>
+            <span class="chip">E-commerce logistics</span>
+            <span class="tl__rank">02 / 04</span>
+          </div>
+          <h3>Ozon — business analyst, logistics quality<small>Direct-flow quality group · Moscow, remote</small></h3>
           <p>Requirements and process analysis for cargo handling quality: unscanned cargo, cross-dock stagnation, inbound planning.</p>
           <ul class="ticks">
-            <li>Prevented <b>≈51.8 M ₽</b> of annual EBITDA loss by automating unscanned-cargo handling — <b>−95%</b> manual cases</li>
-            <li>Found a systemic planning gap of <b>~8 days</b> and quantified exposure above <b>500 M ₽ / month</b>; requirements and roadmap handed to development</li>
-            <li>Stuck cross-dock cargo <b>−79%</b>, its GMV <b>−80%</b>; inbound volume <b>+61%</b></li>
+            <li>Prevented <b>≈51.8 M ₽</b> of annual EBITDA loss by automating unscanned-cargo handling — <b>−95%</b> manual cases (321 → 15 per month)</li>
+            <li>Found a systemic planning gap of <b>~8 days</b> between TMS and route maps and quantified exposure above <b>500 M ₽ / month</b>; requirements and roadmap handed to development</li>
+            <li>Stuck cross-dock cargo <b>−79%</b> (317 → 65 per day), its GMV <b>−80%</b>; automated 40% of the claims process, removing 90–100% of manual effort in adjacent teams</li>
+            <li>Inbound cross-dock volume <b>+61%</b> (384 → 619 m³/day) and GMV <b>+54%</b> through limit and slot hypothesis testing</li>
+            <li>Cut team monitoring effort <b>−75%</b> with Superset / Grafana / bot tooling</li>
           </ul>
-          <div class="tags"><span>Requirements</span><span>BPMN 2.0</span><span>SQL</span><span>ClickHouse</span><span>Power BI</span><span>A/B</span></div>
+          <div class="tags"><span>Requirements</span><span>BPMN 2.0</span><span>SQL</span><span>ClickHouse</span><span>Vertica</span><span>Power BI</span><span>A/B</span></div>
         </li>
 
         <li class="tl reveal">
-          <div class="tl__meta"><span class="mono">IT BUSINESS ANALYSIS</span><span class="chip">Retail IT</span></div>
-          <h3>Globit — retail systems</h3>
-          <p>Business analysis for retail IT: process modelling, functional specifications, acceptance criteria and coordination between business owners and delivery.</p>
-          <div class="tags"><span>AS-IS / TO-BE</span><span>User stories</span><span>UAT</span><span>Backlog</span></div>
-        </li>
-
-        <li class="tl reveal">
-          <div class="tl__meta"><span class="mono">7.5 YEARS · GMP PHARMA</span><span class="chip chip--ok">Regulated</span></div>
-          <h3>Novo Nordisk — process engineering, quality &amp; compliance</h3>
+          <div class="tl__meta">
+            <span class="tl__period">Oct 2016 — Mar 2024</span>
+            <span class="chip chip--ok">Regulated · GMP</span>
+            <span class="tl__rank">03 / 04</span>
+          </div>
+          <h3>Novo Nordisk — process engineering, quality &amp; compliance<small>Microbiologist → Process Engineer → Senior Process Engineer · Kaluga, aseptic production</small></h3>
           <p>Computerized system validation for laboratory and process-control systems; superuser of LIMS and PEMS; experienced user of MES (PAS-X), Veeva Vault, TIMS and SAP.</p>
           <ul class="ticks">
-            <li>Authored and executed <b>URS / FS</b> and <b>IQ / OQ / PQ</b> for laboratory and process-control computerized systems</li>
-            <li>Data integrity (<b>ALCOA+</b>), audit-trail and e-signature checks under <b>EU GMP Annex 11 / 21 CFR Part 11</b>; periodic review and change control</li>
-            <li>Batch preparation <b>14 → 6 hours</b>; validated freezer capacity <b>doubled without CAPEX</b></li>
+            <li>Authored, executed and approved <b>URS / FS</b> and <b>IQ / OQ / PQ</b> for analytical and measuring instruments and test equipment; contributed to qualification of production systems (weighing / dispensing, CIP / SIP, mixing)</li>
+            <li>Data integrity (<b>ALCOA+</b>), audit-trail and e-signature checks under <b>EU GMP Annex 11 / 21 CFR Part 11</b>; periodic review and change control; GAMP 5 risk assessment (participation)</li>
+            <li>Batch preparation <b>14 → 6 hours</b>; contributed to <b>−15%</b> batch production time via a new pH electrode type</li>
+            <li>Validated freezer capacity <b>doubled without CAPEX</b></li>
             <li>Digitised SOPs and logbooks: <b>−50%</b> logbook records with no quality impact</li>
-            <li>Trained <b>13 colleagues</b> on a corporate AI assistant; built a <b>~30-prompt</b> library</li>
+            <li>Owned CAPA, FMEA and SPC trending; supported audits; acted as shift leader / associate manager; highest performance rating <b>three years in a row</b></li>
           </ul>
-          <div class="tags"><span>CSV</span><span>GAMP 5 (participation)</span><span>ALCOA+</span><span>Annex 11</span><span>Part 11</span><span>LIMS</span><span>PEMS</span><span>PAS-X</span></div>
+          <div class="tags"><span>CSV</span><span>GAMP 5</span><span>ALCOA+</span><span>Annex 11</span><span>Part 11</span><span>LIMS</span><span>PEMS</span><span>PAS-X</span><span>Veeva Vault</span></div>
         </li>
 
         <li class="tl reveal">
-          <div class="tl__meta"><span class="mono">EDUCATION</span><span class="chip chip--info">In progress</span></div>
-          <h3>MSc Applied AI · engineering background · languages</h3>
+          <div class="tl__meta">
+            <span class="tl__period">2011 — 2027</span>
+            <span class="chip chip--info">Education · in progress</span>
+            <span class="tl__rank">04 / 04</span>
+          </div>
+          <h3>Education &amp; languages</h3>
           <ul class="ticks">
-            <li><b>MSc Applied AI</b> — in progress, expected 2027</li>
-            <li><b>Specialist, Biotechnology Engineering</b></li>
-            <li><b>Professional retraining: English translator</b> — fluent written and spoken English</li>
+            <li><b>MSc Applied AI</b> (09.04.02 Information Systems &amp; Technologies), UrFU with Netology — 2025–2027, in progress</li>
+            <li><b>Specialist, Biotechnology Engineering</b> — Tula State University, 2011–2015</li>
+            <li><b>Professional retraining: translator (English)</b> — Tula State University, 2013–2016; fluent written and spoken English</li>
+            <li>Earlier internships: Unilever Rus — procurement and technical service, 2015–2016</li>
           </ul>
+          <div class="tags"><span>PL-900</span><span>TRIZ 1/5</span><span>cLEAN 2star</span><span>Data Proficiency</span><span>cGMP auditing</span></div>
         </li>
       </ol>
     </div>
   </section>
 
-  <!-- ══════════ CAPABILITIES ══════════ -->
   <section class="caps" id="capabilities" data-sec="capabilities">
     <div class="sec__head">
       <p class="eyebrow"><i class="dot"></i>Capabilities</p>
-      <h2>What I can be handed</h2>
+      <h2>What I take ownership of</h2>
+      <p class="sec__lede">The work I can be given end to end, with the artefacts and the verification that come with it.</p>
     </div>
-    <div class="caps__grid" id="caps"></div>
+    <div class="caps__grid">
+      <article class="cap reveal" style="--c1:var(--teal);--d:0ms"><span class="cap__no">01</span><h3>Requirements engineering</h3><ul><li>Elicitation with business owners and subject-matter experts</li><li>Business concepts, URS / FS, functional specifications</li><li>User stories, use cases, acceptance criteria</li><li>Backlog prioritisation and UAT coordination</li><li>Traceability from need to verification</li></ul></article>
+      <article class="cap reveal" style="--c1:var(--cyan);--d:60ms"><span class="cap__no">02</span><h3>Process analysis</h3><ul><li>AS-IS and TO-BE modelling in BPMN 2.0</li><li>Process architecture and hand-off design</li><li>KPI trees and Balanced Scorecard</li><li>Root-cause analysis: 5 Why, A3, Ishikawa</li><li>Effect quantified in money before build</li></ul></article>
+      <article class="cap reveal" style="--c1:var(--lime);--d:120ms"><span class="cap__no">03</span><h3>GxP / computerized system validation</h3><ul><li>URS / FS and IQ / OQ / PQ for laboratory and process-control systems</li><li>Data integrity (ALCOA+), audit trail and e-signature checks</li><li>EU GMP Annex 11 / 21 CFR Part 11 alignment</li><li>Periodic review and change control</li><li>GAMP 5 risk assessment (participation)</li><li>LIMS and PEMS superuser; MES (PAS-X), Veeva Vault, TIMS, SAP</li></ul></article>
+      <article class="cap reveal" style="--c1:var(--amber);--d:180ms"><span class="cap__no">04</span><h3>Data &amp; measurement</h3><ul><li>SQL, ClickHouse, Vertica</li><li>Power BI, Tableau, Superset, Grafana, Excel</li><li>A/B testing and experiment readouts</li><li>Metric definition, data quality and dashboards</li><li>Time-series analysis and forecasting</li></ul></article>
+      <article class="cap reveal" style="--c1:var(--magenta);--d:240ms"><span class="cap__no">05</span><h3>Applied AI</h3><ul><li>Corporate AI assistants and locally deployed LLMs</li><li>Prompt libraries and adoption training</li><li>Retrieval-augmented generation and vector search</li><li>Low-code automation of routine operations</li><li>MSc Applied AI in progress</li></ul></article>
+      <article class="cap reveal" style="--c1:var(--violet);--d:300ms"><span class="cap__no">06</span><h3>Delivery &amp; collaboration</h3><ul><li>Working with architects, developers, testers and product owners</li><li>Feature ownership through implementation</li><li>English fluent — qualified translator</li><li>Remote-first, MSK / CET overlap</li><li>Documentation that survives hand-over</li></ul></article>
+    </div>
   </section>
 
-  <!-- ══════════ RESEARCH ══════════ -->
   <section class="research">
     <div class="research__card reveal">
       <span class="chip chip--info">RESEARCH IN PROGRESS</span>
@@ -346,7 +705,6 @@
     </div>
   </section>
 
-  <!-- ══════════ CONTACT ══════════ -->
   <section class="contact" id="contact" data-sec="contact">
     <div class="contact__card">
       <div>
@@ -359,7 +717,7 @@
           <a class="btn btn--ghost btn--lg" href="https://github.com/Ad1ferous" target="_blank" rel="noopener noreferrer">GitHub profile</a>
         </div>
       </div>
-      <ul class="contact__facts mono">
+      <ul class="contact__facts">
         <li><span>Format</span><b>Remote · hybrid by agreement</b></li>
         <li><span>Engagement</span><b>Employment · contractor via EOR</b></li>
         <li><span>Time zone</span><b>UTC+3 · CET overlap</b></li>
@@ -372,8 +730,8 @@
 
 <footer class="foot">
   <div class="foot__in">
-    <p class="mono">PRIVACY — This site is pseudonymous by design and marked <b>noindex</b>. No phone, email, address or date of birth is published. No employer documents, client data or internal screenshots are reproduced; outcomes are aggregate. Team code is linked, never republished.</p>
-    <p class="mono">Built as a static site · no trackers · no third-party requests · <span id="year"></span></p>
+    <p>PRIVACY — This site is pseudonymous by design and marked <b>noindex</b>. No phone, email, address or date of birth is published. No employer documents, client data or internal screenshots are reproduced; outcomes are aggregate. Team code is linked, never republished.</p>
+    <p>Built as a single static file · no trackers · no third-party requests · <span id="year">2026</span></p>
   </div>
 </footer>
 
@@ -389,6 +747,806 @@
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="assets/app.js"></script>
+
+<script>
+(function () {
+'use strict';
+var root = document.documentElement;
+root.classList.add('js');
+
+var $ = function (s, r) { return (r || document).querySelector(s); };
+var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+var clamp = function (v, a, b) { return Math.min(b, Math.max(a, v)); };
+var fmt = function (v, d) { return Number(v).toFixed(d === undefined ? 3 : d); };
+var RM = matchMedia('(prefers-reduced-motion: reduce)');
+var css = function (n) { return getComputedStyle(root).getPropertyValue(n).trim(); };
+var store = {
+  get: function (k, f) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : f; } catch (e) { return f; } },
+  set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+
+/* ── content ── */
+var PROJECTS = [
+  { id:'trip', title:'AI Trip Planner — first working prototype', kinds:['product','team'],
+    role:'Sole author of the prototype stage', weight:10, date:'2026-05', c1:'--teal', c2:'--lime',
+    blurb:'I turned a verbal product concept into the first working service: chat with an AI assistant, places on a map, walkable routes between them.',
+    tags:['FastAPI','React','Vite','YandexGPT','2GIS MapGL','Directions API','Geocoding'],
+    what:['FastAPI backend: registration and login, personal cabinet, trip plans, places and search endpoints.',
+          'React + Vite frontend: login, dashboard and the planning page.',
+          'AI chat assistant on YandexGPT with dialogue history and automatic extraction of places from model replies, rendered on the map.',
+          '2GIS MapGL integration with markers and walking routes through the Directions API.',
+          'Greedy ordering of stops to shorten the walking sequence.',
+          'Place search over a local catalogue plus address geocoding.'],
+    decision:'The first integration targeted Yandex Maps and did not work reliably in our setup. I evaluated the alternative, moved the map layer to 2GIS MapGL + Directions API, reworked geocoding and fixed route building. That unblocked the prototype, and 2GIS remained the map provider in the later team version.',
+    limits:['Prototype, not production: users, plans and places live in server memory and are lost on restart.',
+            'Stop ordering is a greedy heuristic over straight-line distances.',
+            'No automated tests, no persistent storage, no migrations at this stage.'],
+    provenance:'Team project at Ural Federal University. The prototype stage was my individual work; the later rebuild was team work on a different stack (Next.js 14 + TypeScript, PostgreSQL, Redis, async SQLAlchemy, Alembic, JWT with refresh, background generation jobs). My fork preserves the prototype and is intentionally not synced.',
+    kv:[['Stage','Prototype · Apr–May 2026'],['Team','Cross-functional, UrFU'],['My scope','Backend, frontend, AI, map, routing'],['Data','Local catalogue, no personal data']],
+    links:[['Prototype repository','https://github.com/Ad1ferous/ai-trip-planner-prototype'],['Current team version','https://github.com/AlexTilta/DAHL']] },
+
+  { id:'ts', title:'Dissolved oxygen — 24-hour forecasting', kinds:['data'],
+    role:'Full analysis, model comparison, pipeline decision', weight:9, date:'2026-07', c1:'--cyan', c2:'--teal',
+    blurb:'Eleven forecasting models and three anomaly-detection methods compared on identical rolling-origin windows; a deliberate choice of the shipped pipeline.',
+    tags:['Time series','AutoARIMA','RandomForest','XGBoost','LightGBM','LSTM','GRU','CNN1D','Isolation Forest'],
+    what:['Public Brisbane water-quality dataset; 30-minute samples resampled to hourly means; last 2 000 observations (~83 days).',
+          'EDA: daily seasonality and stationarity confirmed.',
+          'Five statistical, three machine-learning and three deep-learning models, all scored on the same windows (n_windows=3, step_size=24).',
+          'Anomaly screening with Isolation Forest, STL + IQR and DBSCAN.',
+          'Metrics: MAE, RMSE, MAPE, sMAPE; documented model comparison and pipeline rationale.'],
+    decision:'RandomForest scored best (RMSE 0.381) but the pipeline uses AutoARIMA (0.471): stable, interpretable, and no recursive lag forecasting to accumulate error over 24 steps. Held-out RMSE 0.4709, MAE 0.3340, MAPE ≈ 4.8%; inference under one second on CPU.',
+    limits:['Single series, single location, ~83 days of hourly data, no external regressors.',
+            'ML models rely on recursive forecasting at this horizon.',
+            'Academic prototype, not a production service.'],
+    provenance:'Individual coursework. Full code, EDA and comparison in the repository notebook.',
+    kv:[['Horizon','24 steps (24 h)'],['Validation','Rolling origin, 3 windows'],['Models','11 + 3 anomaly methods'],['Chosen','AutoARIMA']],
+    links:[['Repository','https://github.com/Ad1ferous/time-series-analysis']] },
+
+  { id:'fraud', title:'Fraud detection with XAI and an LLM explanation layer', kinds:['team','data'],
+    role:'Initiator · first pass across all four roles', weight:8, date:'2026-11', c1:'--amber', c2:'--magenta',
+    blurb:'I started the project and completed the first pass through the staged assignments in every role, then handed the work on to teammates who carried it further.',
+    tags:['ML service','FastAPI','TreeSHAP','LLM layer','Pydantic','Tests','CI','Observability'],
+    what:['Initiated the project and completed the initial pass through the staged assignments across all four roles: architecture and API contracts; data and model training; model testing with XAI and LLM integration; monitoring, validation and documentation.',
+          'Teammates joined later and continued the project; the maintained continuation lives in a teammate repository.',
+          'The service scores a transaction, explains the risk factors and recommends manual review rather than blocking automatically.'],
+    decision:'Explainability was treated as a product requirement, not a nice-to-have: an operator needs a reason before acting. The maintained continuation reports ExtraTrees v4 as the selected model — validation PR-AUC 0.343 and ROC-AUC 0.803 on 5 000 / 1 000 / 1 000 synthetic train / validation / test splits.',
+    limits:['Educational demonstration on synthetic data; the score is not a calibrated banking fraud probability.',
+            'Not connected to real payment operations; no automatic blocking.',
+            'MLflow tracking, Great Expectations, external alerting and industrial deployment are not claimed as completed.'],
+    provenance:'Team ML/MLOps coursework. My archived repository is the original stage; the current version is owned and maintained by a teammate. Metrics quoted above belong to that maintained version.',
+    kv:[['My stage','Initiation + first full pass'],['Team','Four roles'],['Data','Synthetic'],['Status','Archived original · maintained fork']],
+    links:[['My original version (archived)','https://github.com/Ad1ferous/Fraud_Detection_with-XAI_and_LLM'],['Maintained continuation','https://github.com/SamDerden/Fraud_Detection_with-XAI_and_LLM']] },
+
+  { id:'speech', title:'Speech sentiment service for Telegram', kinds:['team','data','product'],
+    role:'ASR model selection · server-side recognition · EDA · end-to-end testing', weight:8, date:'2026-12', c1:'--magenta', c2:'--violet',
+    blurb:'A working Telegram bot that classifies Russian voice and text messages, with a separate out-of-domain status instead of a forced label.',
+    tags:['ASR','NLP','Sentiment','Telegram bot','OOD detection','EDA','E2E testing'],
+    what:['Selected the speech-recognition model and implemented server-side speech recognition.',
+          'Participated in dataset selection and performed exploratory data analysis.',
+          'Tested the final product end to end, including the bot limits and the transcript returned to the user.'],
+    decision:'Three classes — neutral, positive, negative — plus a separate out-of-domain status, so unrelated messages are not forced into a sentiment class. The server strips links, e-mail addresses and HTML before classification.',
+    limits:['Classifier input is capped at 128 tokens; text beyond that does not influence the decision.',
+            'Requests up to 10 000 characters; audio up to 10 minutes and 20 MiB; response wait up to 5 minutes.',
+            'Academic service, not a commercial product.'],
+    provenance:'NLP coursework, team of five. The repository is owned and maintained by a teammate; I am a listed team member, not the maintainer. No code or data is republished here.',
+    kv:[['Classes','Neutral / positive / negative + OOD'],['Team','5 contributors'],['My scope','ASR, server recognition, EDA, testing'],['Repository','Owned by teammate']],
+    links:[['Team repository','https://github.com/SamDerden/SpeechSense']] },
+
+  { id:'vector', title:'Regional career-guidance platform for school students', kinds:['team','product'],
+    role:'UX research · systems analysis', weight:9, date:'2026-12', c1:'--violet', c2:'--cyan',
+    blurb:'A cross-functional product: from interests to professional hypotheses, then to testable actions and an individual educational route.',
+    tags:['UX research','Systems analysis','Next.js','PostgreSQL','Background worker','OOD service','CI','Docker'],
+    what:['UX research and systems analysis in a cross-functional university product team.',
+          'Worked on the flow from interests to hypotheses, verified actions and a personal educational route, including the report a student receives.'],
+    decision:'The platform separates generation from the request cycle: a worker handles generation jobs, and an out-of-domain service decides how to treat inputs outside the supported scope. Contract, build, regression, browser and portability checks run in CI.',
+    limits:['A regional pilot for one oblast, with a versioned catalogue and semantic index rather than open-web coverage.',
+            'Age policy and guardrails are part of the product and must not be bypassed.'],
+    provenance:'Cross-functional UrFU team of seven. The repository is owned by a teammate; my contribution is research and analysis, not the whole codebase.',
+    kv:[['Role','UX Researcher / systems analyst'],['Team','7 contributors'],['Stack','Next.js · PostgreSQL · worker · OOD'],['Updated','December 2026']],
+    links:[['Team repository','https://github.com/SamDerden/vector_prof']] },
+
+  { id:'retrain', title:'Automated retraining, AutoML and A/B testing', kinds:['learning','data'],
+    role:'Coursework · under review', weight:5, date:'2026-12', c1:'--lime', c2:'--teal',
+    blurb:'Coursework on the retraining loop: automated model refresh, AutoML search and A/B comparison of candidates.',
+    tags:['AutoML','Retraining','A/B testing','MLOps'],
+    what:['Automated retraining pipeline, AutoML candidate search and A/B comparison of model versions.'],
+    decision:'Submitted coursework; the repository is deliberately left untouched until the review is finished.',
+    limits:['Coursework scope, not a production MLOps platform.'],
+    provenance:'Individual coursework. Currently under review by the instructor — description and repository will be updated after the review.',
+    kv:[['Status','Under review'],['Type','Coursework'],['Scope','Retraining · AutoML · A/B']],
+    links:[['Repository','https://github.com/Ad1ferous/ml_retrain_hw']] },
+
+  { id:'monitor', title:'Model monitoring and risk management', kinds:['learning','data'],
+    role:'Coursework · under review', weight:5, date:'2026-12', c1:'--info', c2:'--lime',
+    blurb:'Coursework on watching a model in service: drift detection, risk signals and alerting.',
+    tags:['Monitoring','Drift','Risk management','Alerting'],
+    what:['Monitoring of a deployed model: drift detection, risk signals and alerting rules.'],
+    decision:'Submitted coursework; left untouched until the review is finished.',
+    limits:['Coursework scope, not an industrial observability stack.'],
+    provenance:'Individual coursework, currently under review.',
+    kv:[['Status','Under review'],['Type','Coursework'],['Scope','Drift · risk · alerts']],
+    links:[['Repository','https://github.com/Ad1ferous/-ml-monitoring-hw']] },
+
+  { id:'oop', title:'Fitness tracker module — OOP practice', kinds:['learning'],
+    role:'Guided coursework', weight:3, date:'2022-08', c1:'--cool', c2:'--teal',
+    blurb:'Yandex Practicum coursework: classes for workout data, input validation and result reporting, covered by unit tests.',
+    tags:['Python','OOP','pytest','Validation'],
+    what:['A Python module built around object-oriented design: workout classes, validation and result reporting, with unit tests.'],
+    decision:'Kept as a record of fundamentals, clearly labelled as guided coursework rather than original product work.',
+    limits:['Guided coursework, not an original product.'],
+    provenance:'Yandex Practicum, 2022.',
+    kv:[['Provider','Yandex Practicum'],['Year','2022'],['Type','Guided coursework']],
+    links:[['Repository','https://github.com/Ad1ferous/python-oop-fitness-tracker']] },
+
+  { id:'django', title:'Django blog — learning project', kinds:['learning'],
+    role:'Guided coursework', weight:3, date:'2022-08', c1:'--cool', c2:'--cyan',
+    blurb:'Yandex Practicum coursework: posts and groups, author pages, comments, admin panel, templates and static files.',
+    tags:['Python','Django','SQLite','Templates'],
+    what:['A Django blog application: posts and groups, author pages, comments, admin panel, templates and static files.'],
+    decision:'Kept as a record of Django fundamentals; licence preserved as provided with the coursework template.',
+    limits:['Guided coursework, not an original product.'],
+    provenance:'Yandex Practicum, 2022. BSD 3-Clause licence as supplied with the template.',
+    kv:[['Provider','Yandex Practicum'],['Year','2022'],['Licence','BSD 3-Clause']],
+    links:[['Repository','https://github.com/Ad1ferous/django-blog']] }
+];
+
+var MODELS = [
+  { name:'RandomForest',  rmse:.3813, mae:.2968, mape:4.21, smape:4.17, c:'--teal',    p:'diag' },
+  { name:'XGBoost',       rmse:.4147, mae:.3116, mape:4.49, smape:4.42, c:'--cyan',    p:'dots' },
+  { name:'CNN1D',         rmse:.4310, mae:.3427, mape:4.88, smape:4.83, c:'--lime',    p:'cross' },
+  { name:'LightGBM',      rmse:.4396, mae:.3153, mape:4.58, smape:4.45, c:'--amber',   p:'vert' },
+  { name:'AutoARIMA',     rmse:.4709, mae:.3340, mape:4.85, smape:4.69, c:'--magenta', p:'horz', pick:true },
+  { name:'SeasonalNaive', rmse:.4751, mae:.3375, mape:4.91, smape:4.75, c:'--violet',  p:'wave' }
+];
+
+/* ── navigation ── */
+var nav = $('#nav'), navLinks = $('#navLinks'), burger = $('#burger');
+var links = $$('#navLinks a'), progress = $('#progress'), secs = $$('section[data-sec]');
+
+function setNavH() { root.style.setProperty('--nav-h', nav.offsetHeight + 'px'); }
+setNavH();
+addEventListener('resize', setNavH);
+
+function closeMenu() {
+  burger.setAttribute('aria-expanded', 'false');
+  navLinks.classList.remove('is-open');
+}
+burger.addEventListener('click', function () {
+  var open = burger.getAttribute('aria-expanded') === 'true';
+  burger.setAttribute('aria-expanded', String(!open));
+  navLinks.classList.toggle('is-open', !open);
+});
+links.forEach(function (a) { a.addEventListener('click', closeMenu); });
+
+var scrollQueued = false;
+function onScroll() {
+  scrollQueued = false;
+  var max = root.scrollHeight - root.clientHeight;
+  progress.style.width = (max > 0 ? (root.scrollTop / max) * 100 : 0) + '%';
+  nav.classList.toggle('is-stuck', root.scrollTop > 12);
+  var line = root.scrollTop + nav.offsetHeight + 90;
+  var current = secs.length ? secs[0].dataset.sec : null;
+  secs.forEach(function (s) { if (s.offsetTop <= line) current = s.dataset.sec; });
+  links.forEach(function (a) { a.classList.toggle('is-active', a.dataset.nav === current); });
+}
+addEventListener('scroll', function () {
+  if (!scrollQueued) { scrollQueued = true; requestAnimationFrame(onScroll); }
+}, { passive: true });
+onScroll();
+
+var revealer = new IntersectionObserver(function (entries) {
+  entries.forEach(function (e) {
+    if (e.isIntersecting) { e.target.classList.add('is-in'); revealer.unobserve(e.target); }
+  });
+}, { rootMargin: '0px 0px -8% 0px', threshold: .08 });
+$$('.reveal').forEach(function (el) { revealer.observe(el); });
+
+$('#year').textContent = new Date().getFullYear();
+var WORDS = ['Requirements','BPMN 2.0','URS / FS','IQ · OQ · PQ','ALCOA+','Annex 11','21 CFR Part 11','Change control','LIMS','PEMS','PAS-X','SAP','SQL','ClickHouse','Power BI','A/B testing','RAG','Local LLM','Prompt libraries','KPI effect'];
+var strip = WORDS.map(function (w) { return '<b>◆</b> ' + w; }).join(' ');
+$('#marquee').innerHTML = '<span>' + strip + '</span><span>' + strip + '</span>';
+
+/* ── toast ── */
+var toastEl = $('#toast'), toastTimer;
+function toast(msg) {
+  toastEl.textContent = msg;
+  toastEl.classList.add('is-on');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function () { toastEl.classList.remove('is-on'); }, 2600);
+}
+
+/* ── work ── */
+var cardsEl = $('#cards'), emptyEl = $('#empty'), qEl = $('#q'), sortEl = $('#sort');
+var view = Object.assign({ filter:'all', q:'', sort:'impact' }, store.get('pf.view', {}), store.get('pf.saved', {}));
+$('#toolbar').hidden = false;
+$('#workFallback').hidden = true;
+qEl.value = view.q;
+sortEl.value = view.sort;
+
+function counts() {
+  var n = function (k) { return PROJECTS.filter(function (p) { return k === 'all' || p.kinds.indexOf(k) >= 0; }).length; };
+  $('#nAll').textContent = n('all');
+  $('#nProduct').textContent = n('product');
+  $('#nData').textContent = n('data');
+  $('#nTeam').textContent = n('team');
+  $('#nLearning').textContent = n('learning');
+}
+function visibleProjects() {
+  var q = view.q.trim().toLowerCase();
+  var out = PROJECTS.filter(function (p) { return view.filter === 'all' || p.kinds.indexOf(view.filter) >= 0; });
+  if (q) {
+    out = out.filter(function (p) {
+      return (p.title + ' ' + p.role + ' ' + p.blurb + ' ' + p.tags.join(' ') + ' ' + p.what.join(' ')).toLowerCase().indexOf(q) >= 0;
+    });
+  }
+  var sorters = {
+    impact: function (a, b) { return b.weight - a.weight || b.date.localeCompare(a.date); },
+    recent: function (a, b) { return b.date.localeCompare(a.date) || b.weight - a.weight; },
+    az: function (a, b) { return a.title.localeCompare(b.title); }
+  };
+  return out.sort(sorters[view.sort] || sorters.impact);
+}
+function renderCards() {
+  var list = visibleProjects();
+  cardsEl.innerHTML = list.map(function (p) {
+    return '<button class="card" style="--c1:var(' + p.c1 + ');--c2:var(' + p.c2 + ')" data-id="' + p.id + '" aria-haspopup="dialog">' +
+      '<div class="card__top"><h3>' + p.title + '</h3></div>' +
+      '<span class="card__role">' + p.role + '</span>' +
+      '<p>' + p.blurb + '</p>' +
+      '<div class="tags">' + p.tags.slice(0, 5).map(function (t) { return '<span>' + t + '</span>'; }).join('') + '</div>' +
+      '<div class="card__foot"><span class="mono">' + p.date + '</span><span class="card__more">Details →</span></div>' +
+      '</button>';
+  }).join('');
+  emptyEl.hidden = list.length > 0;
+  $$('#filters .pill').forEach(function (b) { b.classList.toggle('is-on', b.dataset.filter === view.filter); });
+  store.set('pf.view', view);
+}
+counts();
+renderCards();
+
+$('#filters').addEventListener('click', function (e) {
+  var b = e.target.closest('.pill');
+  if (!b) return;
+  view.filter = b.dataset.filter;
+  renderCards();
+});
+var searchTimer;
+qEl.addEventListener('input', function () {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(function () { view.q = qEl.value; renderCards(); }, 130);
+});
+sortEl.addEventListener('change', function () { view.sort = sortEl.value; renderCards(); });
+$('#clearFilters').addEventListener('click', function () {
+  view.filter = 'all'; view.q = ''; qEl.value = ''; renderCards();
+});
+$('#saveView').addEventListener('click', function () {
+  store.set('pf.saved', { filter: view.filter, q: view.q, sort: view.sort });
+  toast('View saved in this browser');
+});
+
+var drawer = $('#drawer'), panel = $('.drawer__panel', drawer), dBody = $('#dBody');
+var lastFocused = null;
+function openDrawer(id) {
+  var p = PROJECTS.filter(function (x) { return x.id === id; })[0];
+  if (!p) return;
+  lastFocused = document.activeElement;
+  $('#dKind').textContent = p.role;
+  $('#dTitle').textContent = p.title;
+  dBody.innerHTML =
+    '<div class="dsec"><h4>What it is</h4><p>' + p.blurb + '</p></div>' +
+    '<div class="dkv">' + p.kv.map(function (r) { return '<div><span>' + r[0] + '</span><b>' + r[1] + '</b></div>'; }).join('') + '</div>' +
+    '<div class="dsec"><h4>What I did</h4><ul>' + p.what.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div>' +
+    '<div class="dsec"><h4>Key decision</h4><p>' + p.decision + '</p></div>' +
+    '<div class="dsec"><h4>Limitations — stated plainly</h4><ul>' + p.limits.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div>' +
+    '<div class="dsec"><h4>Provenance &amp; attribution</h4><p>' + p.provenance + '</p></div>' +
+    '<div class="dsec"><h4>Stack</h4><div class="tags">' + p.tags.map(function (t) { return '<span>' + t + '</span>'; }).join('') + '</div></div>' +
+    '<div class="dsec"><h4>Links</h4><div class="dlinks">' + p.links.map(function (l) {
+      return '<a class="btn btn--ghost btn--sm" href="' + l[1] + '" target="_blank" rel="noopener noreferrer">' + l[0] + '</a>';
+    }).join('') + '</div></div>';
+  dBody.scrollTop = 0;
+  drawer.hidden = false;
+  document.body.style.overflow = 'hidden';
+  panel.focus();
+}
+function closeDrawer() {
+  drawer.hidden = true;
+  document.body.style.overflow = '';
+  if (lastFocused && lastFocused.isConnected) lastFocused.focus();
+}
+cardsEl.addEventListener('click', function (e) {
+  var card = e.target.closest('.card');
+  if (card) openDrawer(card.dataset.id);
+});
+drawer.addEventListener('click', function (e) { if (e.target.closest('[data-close]')) closeDrawer(); });
+
+addEventListener('keydown', function (e) {
+  if (e.key === 'Escape' && navLinks.classList.contains('is-open')) { closeMenu(); burger.focus(); return; }
+  if (drawer.hidden) return;
+  if (e.key === 'Escape') { closeDrawer(); return; }
+  if (e.key !== 'Tab') return;
+  var f = $$('a[href],button,input,select,[tabindex]:not([tabindex="-1"])', panel).filter(function (el) { return el.offsetParent !== null; });
+  if (!f.length) return;
+  var first = f[0], last = f[f.length - 1];
+  if (e.shiftKey && (document.activeElement === first || document.activeElement === panel)) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+});
+
+$('#copyLink').addEventListener('click', function () {
+  var url = 'https://www.linkedin.com/in/dmitrii-kadakin';
+  var done = function () { toast('LinkedIn link copied'); };
+  var fail = function () { toast('Copy failed — use the LinkedIn button'); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(done, function () { legacyCopy(url) ? done() : fail(); });
+  } else {
+    legacyCopy(url) ? done() : fail();
+  }
+});
+function legacyCopy(text) {
+  var ta = document.createElement('textarea');
+  ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  var ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+  ta.remove();
+  return ok;
+}
+
+/* ── results chart ── */
+var barEl = $('#barChart'), metric = 'rmse';
+$('#metricbar').hidden = false;
+var PATTERNS = {
+  diag:  '<path d="M0 8 L8 0" stroke="COL" stroke-width="2"/>',
+  dots:  '<circle cx="4" cy="4" r="1.6" fill="COL"/>',
+  cross: '<path d="M0 4 H8 M4 0 V8" stroke="COL" stroke-width="1.4"/>',
+  vert:  '<path d="M4 0 V8" stroke="COL" stroke-width="2.2"/>',
+  horz:  '<path d="M0 4 H8" stroke="COL" stroke-width="2.2"/>',
+  wave:  '<path d="M0 6 Q2 2 4 6 T8 6" fill="none" stroke="COL" stroke-width="1.6"/>'
+};
+function drawBars() {
+  var W = 640, rowH = 46, padT = 16, padB = 30, padL = 132, padR = 66;
+  var H = padT + MODELS.length * rowH + padB;
+  var max = Math.max.apply(null, MODELS.map(function (m) { return m[metric]; })) * 1.14;
+  var iw = W - padL - padR;
+  var digits = (metric === 'rmse' || metric === 'mae') ? 4 : 2;
+  var defs = MODELS.map(function (m, i) {
+    return '<pattern id="p' + i + '" width="8" height="8" patternUnits="userSpaceOnUse">' +
+      PATTERNS[m.p].replace(/COL/g, css(m.c)) + '</pattern>';
+  }).join('');
+  var rows = MODELS.map(function (m, i) {
+    var y = padT + i * rowH, bh = 24;
+    var w = Math.max(3, (m[metric] / max) * iw);
+    return '<g>' +
+      '<text x="' + (padL - 12) + '" y="' + (y + bh / 2 + 4) + '" text-anchor="end" font-size="12" fill="' + css('--text') + '">' + m.name + (m.pick ? ' ★' : '') + '</text>' +
+      '<rect x="' + padL + '" y="' + y + '" width="' + iw + '" height="' + bh + '" rx="6" fill="' + css('--ink2') + '" stroke="' + css('--line') + '"/>' +
+      '<rect x="' + padL + '" y="' + y + '" width="' + w + '" height="' + bh + '" rx="6" fill="' + css(m.c) + '" opacity=".28"/>' +
+      '<rect x="' + padL + '" y="' + y + '" width="' + w + '" height="' + bh + '" rx="6" fill="url(#p' + i + ')" opacity=".95"/>' +
+      '<rect x="' + padL + '" y="' + y + '" width="' + w + '" height="' + bh + '" rx="6" fill="none" stroke="' + css(m.c) + '" stroke-width="1.4"/>' +
+      '<text x="' + (padL + w + 10) + '" y="' + (y + bh / 2 + 4) + '" font-size="12" fill="' + css(m.c) + '">' + m[metric].toFixed(digits) + '</text>' +
+      '</g>';
+  }).join('');
+  var ticks = [0, .25, .5, .75, 1].map(function (t) {
+    var x = padL + t * iw;
+    return '<line x1="' + x + '" y1="' + (padT - 6) + '" x2="' + x + '" y2="' + (H - padB + 4) + '" stroke="' + css('--line') + '" stroke-dasharray="3 5"/>' +
+      '<text x="' + x + '" y="' + (H - padB + 20) + '" font-size="10" text-anchor="middle">' + (max * t).toFixed(2) + '</text>';
+  }).join('');
+  barEl.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Model comparison by ' + metric.toUpperCase() + ', lower is better">' +
+    '<defs>' + defs + '</defs>' + ticks + rows +
+    '<text x="' + padL + '" y="' + (H - 4) + '" font-size="10">' + metric.toUpperCase() + ' · lower is better · ★ chosen for the pipeline</text></svg>';
+}
+$('#metricbar').addEventListener('click', function (e) {
+  var b = e.target.closest('.pill');
+  if (!b) return;
+  metric = b.dataset.metric;
+  $$('#metricbar .pill').forEach(function (x) { x.classList.toggle('is-on', x === b); });
+  drawBars();
+});
+drawBars();
+
+/* ── Forecast Lab ── */
+var DEFAULTS = { seed:20260424, hours:336, horizon:24, amp:1.1, noise:.28, trend:.02,
+                 model:'ensemble', windows:3, anom:2.6, smooth:.35, speed:1,
+                 grid:true, anomShow:true, theme:'assay' };
+var L = Object.assign({}, DEFAULTS, store.get('pf.lab', {}));
+root.dataset.theme = L.theme;
+
+var cvs = $('#labCanvas'), ctx = cvs.getContext('2d'), wrap = $('#labWrap');
+var readEl = $('#labRead'), hoverEl = $('#labHover'), legendEl = $('#labLegend');
+var CONTROLS = { model:'#cModel', horizon:'#cHorizon', hours:'#cHours', amp:'#cAmp', noise:'#cNoise',
+                 trend:'#cTrend', windows:'#cWin', anom:'#cAnom', smooth:'#cSmooth', speed:'#cSpeed',
+                 grid:'#cGrid', anomShow:'#cAnomShow', theme:'#cTheme' };
+var OUTPUTS = { horizon:'#vHorizon', hours:'#vHours', amp:'#vAmp', noise:'#vNoise', trend:'#vTrend',
+                windows:'#vWin', anom:'#vAnom', smooth:'#vSmooth', speed:'#vSpeed' };
+var MODEL_LABEL = { naive:'Seasonal naive', stat:'Seasonal + trend', ml:'Lag regression', ensemble:'Blend' };
+
+function syncInputs() {
+  Object.keys(CONTROLS).forEach(function (k) {
+    var el = $(CONTROLS[k]);
+    if (!el) return;
+    if (el.type === 'checkbox') el.checked = !!L[k]; else el.value = L[k];
+  });
+  Object.keys(OUTPUTS).forEach(function (k) {
+    var el = $(OUTPUTS[k]);
+    if (!el) return;
+    var integer = (k === 'horizon' || k === 'hours' || k === 'windows');
+    el.textContent = integer ? L[k] : Number(L[k]).toFixed((k === 'speed' || k === 'anom') ? 1 : 2);
+  });
+  $('#vSeed').textContent = L.seed;
+}
+Object.keys(CONTROLS).forEach(function (k) {
+  var el = $(CONTROLS[k]);
+  if (!el) return;
+  el.addEventListener('input', function () {
+    L[k] = el.type === 'checkbox' ? el.checked : (el.tagName === 'SELECT' ? el.value : Number(el.value));
+    if (k === 'hours') L.hours = clamp(Math.round(L.hours / 24) * 24, 168, 672);
+    if (k === 'theme') { root.dataset.theme = L.theme; drawBars(); }
+    syncInputs();
+    recompute(['speed','grid','anomShow','theme'].indexOf(k) < 0);
+    store.set('pf.lab', L);
+  });
+});
+$('#seedUp').addEventListener('click', function () { L.seed++; syncInputs(); recompute(true); store.set('pf.lab', L); });
+$('#seedDown').addEventListener('click', function () { L.seed = Math.max(1, L.seed - 1); syncInputs(); recompute(true); store.set('pf.lab', L); });
+$('#btnReset').addEventListener('click', function () {
+  Object.assign(L, DEFAULTS);
+  root.dataset.theme = L.theme;
+  syncInputs(); drawBars(); recompute(true); store.set('pf.lab', L);
+  toast('Lab reset to defaults');
+});
+$('#btnRandom').addEventListener('click', function () {
+  var r = function (a, b, step) { return Math.round((a + Math.random() * (b - a)) / step) * step; };
+  Object.assign(L, {
+    seed: Math.floor(Math.random() * 9e7) + 1,
+    amp: r(.4, 2.2, .05), noise: r(.06, .7, .01), trend: r(-.2, .2, .01),
+    horizon: r(8, 42, 1), hours: r(192, 624, 24), windows: r(1, 5, 1),
+    anom: r(1.8, 4.2, .1), smooth: r(0, 1, .05),
+    model: ['naive','stat','ml','ensemble'][Math.floor(Math.random() * 4)]
+  });
+  syncInputs(); recompute(true); store.set('pf.lab', L);
+  toast('Randomized scenario');
+});
+
+function mulberry(a) {
+  return function () {
+    a |= 0; a = a + 0x6D2B79F5 | 0;
+    var t = Math.imul(a ^ a >>> 15, 1 | a);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+function gauss(rnd) {
+  var u = 0, v = 0;
+  while (!u) u = rnd();
+  while (!v) v = rnd();
+  return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+}
+function solve3(A, b) {
+  var M = A.map(function (row, i) { return row.concat([b[i]]); });
+  for (var i = 0; i < 3; i++) {
+    var pivot = i;
+    for (var r = i + 1; r < 3; r++) if (Math.abs(M[r][i]) > Math.abs(M[pivot][i])) pivot = r;
+    if (Math.abs(M[pivot][i]) < 1e-9) return null;
+    var tmp = M[i]; M[i] = M[pivot]; M[pivot] = tmp;
+    for (var r2 = 0; r2 < 3; r2++) {
+      if (r2 === i) continue;
+      var f = M[r2][i] / M[i][i];
+      for (var c = i; c < 4; c++) M[r2][c] -= f * M[i][c];
+    }
+  }
+  return [0, 1, 2].map(function (k) { return M[k][3] / M[k][k]; });
+}
+function score(forecast, actual) {
+  var n = Math.min(forecast.length, actual.length) || 1;
+  var se = 0, ae = 0, pe = 0, spe = 0;
+  for (var i = 0; i < n; i++) {
+    var d = forecast[i] - actual[i];
+    se += d * d;
+    ae += Math.abs(d);
+    pe += Math.abs(d / (actual[i] || 1));
+    spe += Math.abs(d) / ((Math.abs(forecast[i]) + Math.abs(actual[i])) / 2 || 1);
+  }
+  return { rmse: Math.sqrt(se / n), mae: ae / n, mape: 100 * pe / n, smape: 100 * spe / n };
+}
+function mean(arr) { return arr.reduce(function (a, b) { return a + b; }, 0) / (arr.length || 1); }
+
+var S = null;
+function build() {
+  var rnd = mulberry(L.seed), n = L.hours, h = L.horizon, total = n + h;
+  var obs = [], ar = 0;
+  for (var t = 0; t < total; t++) {
+    var seasonal = L.amp * Math.sin(2 * Math.PI * (t - 6) / 24) + .32 * L.amp * Math.sin(2 * Math.PI * t / 168);
+    ar = .55 * ar + gauss(rnd) * L.noise;
+    obs.push(8.4 + seasonal + L.trend * (t / 24) + ar);
+  }
+  var hist = obs.slice(0, n), actual = obs.slice(n);
+  var use = Math.min(n, 24 * 14);
+  var profile = new Array(24).fill(0), c24 = new Array(24).fill(0);
+  for (var i = n - use; i < n; i++) { profile[i % 24] += hist[i]; c24[i % 24]++; }
+  for (var k = 0; k < 24; k++) profile[k] = c24[k] ? profile[k] / c24[k] : hist[n - 24 + k];
+  var mu = mean(hist.slice(n - use));
+
+  var daily = [];
+  for (var d = 0; d + 24 <= use; d += 24) daily.push(mean(hist.slice(n - use + d, n - use + d + 24)));
+  var slope = 0;
+  if (daily.length > 2) {
+    var mx = (daily.length - 1) / 2, my = mean(daily), num = 0, den = 0;
+    daily.forEach(function (y, idx) { num += (idx - mx) * (y - my); den += Math.pow(idx - mx, 2); });
+    slope = den ? num / den : 0;
+  }
+  var stat = [];
+  for (var s = 0; s < h; s++) stat.push(profile[(n + s) % 24] + slope * (s / 24));
+
+  var X = [], Y = [];
+  for (var j = 48; j < n; j++) {
+    var m24 = mean(hist.slice(j - 24, j));
+    X.push([1, hist[j - 24] - m24, hist[j - 48] - m24]);
+    Y.push(hist[j] - m24);
+  }
+  var A = [[0,0,0],[0,0,0],[0,0,0]], b = [0,0,0], lambda = 1.2;
+  for (var r = 0; r < X.length; r++) {
+    for (var a1 = 0; a1 < 3; a1++) {
+      b[a1] += X[r][a1] * Y[r];
+      for (var a2 = 0; a2 < 3; a2++) A[a1][a2] += X[r][a1] * X[r][a2];
+    }
+  }
+  for (var dg = 0; dg < 3; dg++) A[dg][dg] += lambda;
+  var w = solve3(A, b) || [0, .6, .2];
+
+  var ext = hist.slice(), ml = [];
+  for (var m = 0; m < h; m++) {
+    var mm = mean(ext.slice(-24));
+    var l24 = ext[ext.length - 24] - mm, l48 = ext[ext.length - 48] - mm;
+    var damp = Math.exp(-m / 36);
+    var v = mm + damp * (w[0] + w[1] * l24 + w[2] * l48) + (1 - damp) * (profile[(n + m) % 24] - mu);
+    ml.push(v); ext.push(v);
+  }
+  var naive = [];
+  for (var q = 0; q < h; q++) naive.push(hist[n - 24 + (q % 24)]);
+  var blend = stat.map(function (v2, i2) { return (1 - L.smooth) * v2 + L.smooth * ml[i2]; });
+  var forecast = ({ naive: naive, stat: stat, ml: ml, ensemble: blend })[L.model] || blend;
+
+  var residuals = hist.map(function (v3, i3) { return v3 - profile[i3 % 24]; });
+  var sorted = residuals.slice().sort(function (a, c) { return a - c; });
+  var median = sorted[Math.floor(sorted.length / 2)];
+  var absDev = residuals.map(function (v4) { return Math.abs(v4 - median); }).sort(function (a, c) { return a - c; });
+  var mad = 1.4826 * (absDev[Math.floor(absDev.length / 2)] || .1);
+  var anomalies = [];
+  hist.forEach(function (v5, i5) { if (Math.abs(v5 - profile[i5 % 24] - median) > L.anom * mad) anomalies.push(i5); });
+  var sigma = Math.sqrt(residuals.reduce(function (a, v6) { return a + Math.pow(v6 - median, 2); }, 0) / Math.max(1, residuals.length));
+
+  var cvSum = 0, cvCount = 0;
+  for (var w2 = 1; w2 <= L.windows; w2++) {
+    var cut = n - w2 * h;
+    if (cut < 72) break;
+    var sub = hist.slice(0, cut), target = hist.slice(cut, cut + h);
+    var p2 = new Array(24).fill(0), cc2 = new Array(24).fill(0);
+    for (var z = Math.max(0, cut - 336); z < cut; z++) { p2[z % 24] += sub[z]; cc2[z % 24]++; }
+    for (var z2 = 0; z2 < 24; z2++) p2[z2] = cc2[z2] ? p2[z2] / cc2[z2] : sub[cut - 24 + z2];
+    var f2 = [];
+    for (var z3 = 0; z3 < h; z3++) f2.push(L.model === 'naive' ? sub[cut - 24 + (z3 % 24)] : p2[(cut + z3) % 24]);
+    cvSum += score(f2, target).rmse; cvCount++;
+  }
+  var err = score(forecast, actual);
+  return { n:n, h:h, total:total, hist:hist, actual:actual, fc:forecast, anomalies:anomalies,
+           sigma:sigma, err:err, cv: cvCount ? cvSum / cvCount : err.rmse };
+}
+
+function renderReadouts() {
+  var e = S.err;
+  var cells = [
+    ['MAE', fmt(e.mae), 'mg/L'],
+    ['RMSE', fmt(e.rmse), 'mg/L'],
+    ['MAPE', fmt(e.mape, 2), '%'],
+    ['sMAPE', fmt(e.smape, 2), '%'],
+    ['CV RMSE', fmt(S.cv), L.windows + ' windows'],
+    ['Anomalies', S.anomalies.length, 'in history'],
+    ['Horizon', S.h, 'hours'],
+    ['Points', S.total, 'hourly']
+  ];
+  readEl.innerHTML = cells.map(function (c) {
+    return '<div><span>' + c[0] + '</span><b>' + c[1] + '</b><em>' + c[2] + '</em></div>';
+  }).join('');
+  var legend = [
+    ['Observed history', css('--teal')],
+    ['Held-out actual', css('--cool')],
+    [MODEL_LABEL[L.model] + ' forecast', css('--accent2')],
+    ['±1.96σ band', css('--cyan')],
+    ['Anomaly', css('--danger')]
+  ];
+  legendEl.innerHTML = legend.map(function (l) {
+    return '<i><s style="background:' + l[1] + '"></s>' + l[0] + '</i>';
+  }).join('');
+}
+
+var raf = 0, lastTs = 0, reveal = RM.matches ? 1 : 0, hover = -1, dirty = true, labVisible = true;
+function invalidate() {
+  dirty = true;
+  if (!raf) raf = requestAnimationFrame(frame);
+}
+function frame(ts) {
+  raf = 0;
+  var now = ts || performance.now();
+  var dt = lastTs ? Math.min(64, now - lastTs) : 16;
+  lastTs = now;
+  var animating = false;
+  if (reveal < 1 && labVisible && !RM.matches) {
+    reveal = Math.min(1, reveal + (dt / 1100) * L.speed);
+    animating = true;
+  }
+  if (dirty || animating) { draw(); dirty = false; }
+  if (animating) raf = requestAnimationFrame(frame); else lastTs = 0;
+}
+function dpr() { return Math.min(2, window.devicePixelRatio || 1); }
+function resize() {
+  var rect = wrap.getBoundingClientRect(), ratio = dpr();
+  cvs.width = Math.max(320, Math.round((rect.width - 12) * ratio));
+  cvs.height = Math.max(220, Math.round((rect.height - 12) * ratio));
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  invalidate();
+}
+function recompute(replay) {
+  S = build();
+  renderReadouts();
+  if (replay && !RM.matches) reveal = 0;
+  invalidate();
+}
+function geometry() {
+  var ratio = dpr();
+  var w = cvs.width / ratio, h = cvs.height / ratio;
+  var pad = { l:46, r:16, t:16, b:30 };
+  var all = S.hist.concat(S.actual, S.fc);
+  var lo = Math.min.apply(null, all), hi = Math.max.apply(null, all);
+  var span = (hi - lo) || 1;
+  lo -= span * .18; hi += span * .18;
+  var iw = w - pad.l - pad.r, ih = h - pad.t - pad.b;
+  return { w:w, h:h, pad:pad, lo:lo, hi:hi, iw:iw, ih:ih,
+    X: function (i) { return pad.l + (i / (S.total - 1)) * iw; },
+    Y: function (v) { return pad.t + (1 - (v - lo) / (hi - lo)) * ih; } };
+}
+function draw() {
+  if (!S) return;
+  var g = geometry();
+  ctx.clearRect(0, 0, g.w, g.h);
+  var mono = '10px ui-monospace,monospace';
+
+  if (L.grid) {
+    ctx.strokeStyle = css('--line'); ctx.lineWidth = 1;
+    ctx.font = mono; ctx.fillStyle = css('--cool');
+    for (var k = 0; k <= 4; k++) {
+      var v = g.lo + (g.hi - g.lo) * k / 4, y = g.Y(v);
+      ctx.beginPath(); ctx.setLineDash([3, 5]);
+      ctx.moveTo(g.pad.l, y); ctx.lineTo(g.w - g.pad.r, y); ctx.stroke(); ctx.setLineDash([]);
+      ctx.textAlign = 'right'; ctx.fillText(v.toFixed(1), g.pad.l - 8, y + 3);
+    }
+    for (var t = 0; t < S.total; t += 24) {
+      var x = g.X(t);
+      ctx.beginPath(); ctx.setLineDash([2, 6]);
+      ctx.moveTo(x, g.pad.t); ctx.lineTo(x, g.h - g.pad.b); ctx.stroke(); ctx.setLineDash([]);
+      if (t % 48 === 0) { ctx.textAlign = 'center'; ctx.fillText('d' + (t / 24 + 1), x, g.h - g.pad.b + 16); }
+    }
+  }
+
+  var originX = g.X(S.n - 1);
+  ctx.fillStyle = css('--cyan'); ctx.globalAlpha = .06;
+  ctx.fillRect(originX, g.pad.t, g.w - g.pad.r - originX, g.ih);
+  ctx.globalAlpha = 1;
+  ctx.strokeStyle = css('--cyan'); ctx.lineWidth = 1.4; ctx.setLineDash([5, 4]);
+  ctx.beginPath(); ctx.moveTo(originX, g.pad.t); ctx.lineTo(originX, g.h - g.pad.b); ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.font = mono; ctx.fillStyle = css('--cyan'); ctx.textAlign = 'left';
+  ctx.fillText('FORECAST ORIGIN', originX + 6, g.pad.t + 12);
+
+  var shown = Math.max(1, Math.round(S.h * reveal));
+  var band = function (i) { return 1.96 * S.sigma * Math.sqrt(1 + i / 12); };
+  ctx.beginPath();
+  ctx.moveTo(g.X(S.n), g.Y(S.fc[0] + band(0)));
+  for (var u = 0; u < shown; u++) ctx.lineTo(g.X(S.n + u), g.Y(S.fc[u] + band(u)));
+  for (var d2 = shown - 1; d2 >= 0; d2--) ctx.lineTo(g.X(S.n + d2), g.Y(S.fc[d2] - band(d2)));
+  ctx.closePath();
+  ctx.fillStyle = css('--cyan'); ctx.globalAlpha = .16; ctx.fill(); ctx.globalAlpha = 1;
+
+  function poly(arr, offset, color, width, dash) {
+    ctx.beginPath(); ctx.strokeStyle = color; ctx.lineWidth = width; ctx.setLineDash(dash || []);
+    arr.forEach(function (v2, i2) {
+      var x2 = g.X(offset + i2), y2 = g.Y(v2);
+      if (i2) ctx.lineTo(x2, y2); else ctx.moveTo(x2, y2);
+    });
+    ctx.stroke(); ctx.setLineDash([]);
+  }
+  poly(S.hist, 0, css('--teal'), 1.9);
+  poly(S.actual, S.n, css('--cool'), 1.6, [5, 4]);
+  poly(S.fc.slice(0, shown), S.n, css('--accent2'), 2.4);
+
+  if (L.anomShow) {
+    ctx.fillStyle = css('--danger');
+    S.anomalies.forEach(function (i3) {
+      ctx.beginPath(); ctx.arc(g.X(i3), g.Y(S.hist[i3]), 3.1, 0, Math.PI * 2); ctx.fill();
+    });
+  }
+
+  if (hover >= 0 && hover < S.total) {
+    var value = hover < S.n ? S.hist[hover] : S.actual[hover - S.n];
+    var hx = g.X(hover), hy = g.Y(value);
+    ctx.strokeStyle = css('--accent2'); ctx.globalAlpha = .5; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(hx, g.pad.t); ctx.lineTo(hx, g.h - g.pad.b); ctx.stroke();
+    ctx.globalAlpha = 1;
+    ctx.beginPath(); ctx.arc(hx, hy, 4.5, 0, Math.PI * 2);
+    ctx.fillStyle = css('--accent2'); ctx.fill();
+    ctx.strokeStyle = css('--ink'); ctx.lineWidth = 2; ctx.stroke();
+    var f = hover >= S.n ? S.fc[hover - S.n] : null;
+    hoverEl.textContent = 't=' + hover + 'h · observed ' + value.toFixed(3) + ' mg/L' +
+      (f !== null ? ' · forecast ' + f.toFixed(3) + ' · error ' + (f - value).toFixed(3) : '');
+  }
+
+  ctx.font = mono; ctx.fillStyle = css('--cool'); ctx.textAlign = 'right';
+  ctx.fillText('mg/L', g.pad.l - 8, g.pad.t - 4);
+}
+
+new IntersectionObserver(function (entries) {
+  entries.forEach(function (e) { labVisible = e.isIntersecting; if (labVisible) invalidate(); });
+}, { threshold: .05 }).observe(wrap);
+new ResizeObserver(resize).observe(wrap);
+addEventListener('resize', resize);
+
+cvs.addEventListener('pointermove', function (e) {
+  if (!S) return;
+  var rect = cvs.getBoundingClientRect(), g = geometry();
+  var i = Math.round(((e.clientX - rect.left - g.pad.l) / g.iw) * (S.total - 1));
+  hover = clamp(i, 0, S.total - 1);
+  invalidate();
+});
+cvs.addEventListener('pointerleave', function () {
+  hover = -1;
+  hoverEl.textContent = 'hover the chart to inspect a point';
+  invalidate();
+});
+if (RM.addEventListener) RM.addEventListener('change', function () { if (RM.matches) reveal = 1; invalidate(); });
+
+function download(name, text, type) {
+  var url = URL.createObjectURL(new Blob([text], { type: type }));
+  var a = document.createElement('a');
+  a.href = url; a.download = name;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+}
+$('#btnCsv').addEventListener('click', function () {
+  var rows = [['hour','series','observed_mg_l','forecast_mg_l','is_anomaly']];
+  S.hist.forEach(function (v, i) { rows.push([i, 'history', v.toFixed(4), '', S.anomalies.indexOf(i) >= 0 ? 1 : 0]); });
+  S.actual.forEach(function (v, i) { rows.push([S.n + i, 'holdout', v.toFixed(4), S.fc[i].toFixed(4), 0]); });
+  download('forecast-lab-' + L.model + '-seed' + L.seed + '.csv',
+    rows.map(function (r) { return r.join(','); }).join('\n'), 'text/csv;charset=utf-8');
+  toast('CSV exported');
+});
+$('#btnSvg').addEventListener('click', function () {
+  var g = geometry();
+  var points = function (arr, offset) {
+    return arr.map(function (v, i) { return g.X(offset + i).toFixed(1) + ',' + g.Y(v).toFixed(1); }).join(' ');
+  };
+  var band = function (i) { return 1.96 * S.sigma * Math.sqrt(1 + i / 12); };
+  var upper = S.fc.map(function (v, i) { return g.X(S.n + i).toFixed(1) + ',' + g.Y(v + band(i)).toFixed(1); });
+  var lower = S.fc.map(function (v, i) { return g.X(S.n + i).toFixed(1) + ',' + g.Y(v - band(i)).toFixed(1); }).reverse();
+  var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + g.w + ' ' + g.h + '" width="' + g.w + '" height="' + g.h + '">' +
+    '<rect width="' + g.w + '" height="' + g.h + '" fill="' + css('--ink') + '"/>' +
+    '<polygon points="' + upper.concat(lower).join(' ') + '" fill="' + css('--cyan') + '" opacity=".18"/>' +
+    '<polyline points="' + points(S.hist, 0) + '" fill="none" stroke="' + css('--teal') + '" stroke-width="1.9"/>' +
+    '<polyline points="' + points(S.actual, S.n) + '" fill="none" stroke="' + css('--cool') + '" stroke-width="1.6" stroke-dasharray="5 4"/>' +
+    '<polyline points="' + points(S.fc, S.n) + '" fill="none" stroke="' + css('--accent2') + '" stroke-width="2.4"/>' +
+    '<line x1="' + g.X(S.n - 1).toFixed(1) + '" y1="' + g.pad.t + '" x2="' + g.X(S.n - 1).toFixed(1) + '" y2="' + (g.h - g.pad.b) + '" stroke="' + css('--cyan') + '" stroke-dasharray="5 4"/>' +
+    (L.anomShow ? S.anomalies.map(function (i) {
+      return '<circle cx="' + g.X(i).toFixed(1) + '" cy="' + g.Y(S.hist[i]).toFixed(1) + '" r="3" fill="' + css('--danger') + '"/>';
+    }).join('') : '') +
+    '<text x="' + g.pad.l + '" y="12" font-family="monospace" font-size="10" fill="' + css('--muted') + '">Forecast Lab · synthetic · ' +
+    MODEL_LABEL[L.model] + ' · seed ' + L.seed + ' · RMSE ' + fmt(S.err.rmse) + ' · MAPE ' + fmt(S.err.mape, 2) + '%</text></svg>';
+  download('forecast-lab-' + L.model + '-seed' + L.seed + '.svg', svg, 'image/svg+xml');
+  toast('SVG downloaded');
+});
+
+syncInputs();
+S = build();
+renderReadouts();
+resize();
+reveal = RM.matches ? 1 : 0;
+invalidate();
+})();
+</script>
 </body>
 </html>
