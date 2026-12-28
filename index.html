@@ -33,7 +33,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--ink);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,svg,canvas{max-width:100%}
 h1,h2,h3{line-height:1.12;letter-spacing:-.02em;margin:0 0 .5em;font-weight:750}
-h1{font-size:clamp(2.1rem,4.6vw,3.7rem)}
+h1{font-size:clamp(2rem,4vw,3.25rem);line-height:1.1}
 h2{font-size:clamp(1.6rem,2.9vw,2.5rem)}
 h3{font-size:clamp(1.1rem,1.7vw,1.35rem)}
 p{margin:0 0 1em}
@@ -42,7 +42,7 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 b{font-weight:700}
 .mono{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cool)}
 .tiny{font-size:.66rem}
-.grad{background:linear-gradient(100deg,var(--teal),var(--cyan) 40%,var(--lime) 72%,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+.grad{background:linear-gradient(100deg,var(--teal),var(--cyan) 38%,var(--lime) 70%,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
 .lede{font-size:1.06rem;color:var(--muted);max-width:62ch}
 :focus-visible{outline:2px solid var(--accent2);outline-offset:3px;border-radius:6px}
 .skip{position:fixed;left:12px;top:-60px;z-index:200;background:var(--accent);color:var(--ink);padding:10px 16px;border-radius:8px;font-weight:700;transition:top .2s}
@@ -271,28 +271,11 @@ input[type=checkbox]:focus-visible+.switch{outline:2px solid var(--accent2);outl
 .cap li{font-size:.88rem;color:var(--muted);padding-left:15px;position:relative}
 .cap li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--c1)}
 
-.thesis{padding-top:0}
-.thesis__card{border:1px solid var(--info);border-radius:var(--r);padding:clamp(20px,3vw,34px);background:linear-gradient(140deg,var(--surf),var(--ink2) 72%);box-shadow:var(--shadow)}
-.thesis__card>p{color:var(--muted);max-width:82ch}
-.thesis__grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:18px;margin-top:20px;align-items:start}
-.panelbox{border:1px solid var(--line);border-radius:var(--r-sm);background:var(--ink2);padding:15px}
-.panelbox h3{font-size:.95rem;margin:0 0 10px}
-.flow{display:grid;gap:6px}
-.flow__btn{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:center;text-align:left;padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--surf);color:var(--muted);font:inherit;font-size:.85rem;cursor:pointer;transition:.2s}
-.flow__btn:hover{border-color:var(--info);color:var(--text)}
-.flow__btn.is-on{border-color:var(--info);background:var(--surf2);color:var(--text)}
-.flow__btn i{font-family:var(--mono);font-style:normal;font-size:.66rem;color:var(--info);text-align:center}
-.flow__detail{margin-top:11px;padding:12px;border-radius:9px;border:1px dashed var(--line);background:var(--surf);color:var(--muted);font-size:.88rem;min-height:86px}
-.flow__detail b{color:var(--text);display:block;margin-bottom:5px;font-size:.9rem}
-.eval{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.eval li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:baseline;font-size:.87rem;color:var(--muted)}
-.eval li b{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--info);white-space:nowrap}
-.cases{display:grid;gap:10px;margin-top:14px}
-.case{border:1px solid var(--line);border-radius:9px;padding:12px;background:var(--surf)}
-.case b{display:block;font-size:.9rem;margin-bottom:4px}
-.case span{color:var(--muted);font-size:.86rem}
-.bounds{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.bounds span{font-family:var(--mono);font-size:.6rem;letter-spacing:.08em;padding:4px 9px;border-radius:99px;border:1px dashed var(--line);color:var(--cool)}
+.research{padding-top:0}
+.research__card{border:1px solid var(--info);border-radius:var(--r);padding:clamp(20px,3vw,32px);background:linear-gradient(120deg,var(--surf),var(--ink2))}
+.research__card h2{margin-top:12px}
+.research__card p{color:var(--muted);max-width:82ch}
+.research__card p:last-of-type{margin-bottom:0}
 
 .contact__card{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(20px,3vw,40px);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3.4vw,40px);background:linear-gradient(140deg,var(--surf),var(--ink2) 70%);box-shadow:var(--shadow)}
 .contact__acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
@@ -328,7 +311,7 @@ input[type=checkbox]:focus-visible+.switch{outline:2px solid var(--accent2);outl
 
 @media (max-width:1180px){.nav__cv{display:none}.nav__links a{padding:9px 8px;font-size:.8rem}}
 @media (max-width:1040px){
-  .hero__grid,.results__grid,.exp__grid,.contact__card,.thesis__grid{grid-template-columns:1fr}
+  .hero__grid,.results__grid,.exp__grid,.contact__card{grid-template-columns:1fr}
   .lab__shell{grid-template-columns:1fr}
   .rail{position:static;max-height:none;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));align-items:end}
   .rail__head,.rail__acts,.rail__note{grid-column:1/-1}
@@ -356,7 +339,6 @@ input[type=checkbox]:focus-visible+.switch{outline:2px solid var(--accent2);outl
   .tbl{font-size:.78rem}
   .tbl th,.tbl td{padding:8px 7px}
   .drawer__panel{width:100%}
-  .eval li{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -413,7 +395,7 @@ input[type=checkbox]:focus-visible+.switch{outline:2px solid var(--accent2);outl
     <div class="hero__grid">
       <div class="hero__copy">
         <p class="eyebrow reveal" style="--d:0ms"><i class="dot"></i>Portfolio · remote from Russia · MSK / CET overlap</p>
-        <h1 class="reveal" style="--d:70ms">I turn complex processes into <span class="grad">clear, testable requirements</span> — and measure the effect in money and KPIs.</h1>
+        <h1 class="reveal" style="--d:70ms">From stakeholder intent to acceptance criteria — and <span class="grad">a measured result at the end</span>.</h1>
         <p class="lede reveal" style="--d:140ms">Business analyst with <b>3 years</b> of IT business analysis (Globit, Ozon) and <b>7.5 years</b> in GMP-regulated pharmaceutical manufacturing (Novo Nordisk). Requirements → BPMN 2.0 → user stories → acceptance criteria → measured outcome. MSc in Applied AI in progress.</p>
         <div class="hero__cta reveal" style="--d:210ms">
           <a class="btn btn--solid btn--lg" href="#experience">Read the experience</a>
@@ -428,7 +410,7 @@ input[type=checkbox]:focus-visible+.switch{outline:2px solid var(--accent2);outl
       </div>
       <aside class="hero__panel reveal" style="--d:200ms" aria-label="Process ribbon">
         <header><span class="mono">PROCESS RIBBON</span><span class="chip chip--ok">AS-IS → TO-BE</span></header>
-        <svg class="ribbon" viewBox="0 0 420 300" role="img" aria-label="From verbal concept to validated requirements: discovery, AS-IS model, gap analysis, TO-BE model, requirements, acceptance and measured effect">
+        <svg class="ribbon" viewBox="0 0 420 300" role="img" aria-label="From stakeholder intent to acceptance criteria: discovery, AS-IS model, gap analysis, TO-BE model and requirements, acceptance and measured effect">
           <defs>
             <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1">
               <stop offset="0" stop-color="var(--teal)"/><stop offset=".5" stop-color="var(--cyan)"/><stop offset="1" stop-color="var(--magenta)"/>
@@ -438,11 +420,11 @@ input[type=checkbox]:focus-visible+.switch{outline:2px solid var(--accent2);outl
           <path d="M40 40 C 150 40 150 100 260 100 S 370 160 260 160 S 150 220 260 220 S 380 260 380 268" fill="none" stroke="url(#rg)" stroke-width="16" stroke-linecap="round" opacity=".22" filter="url(#rsoft)"/>
           <path d="M40 40 C 150 40 150 100 260 100 S 370 160 260 160 S 150 220 260 220 S 380 260 380 268" fill="none" stroke="url(#rg)" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 9" class="ribbon__flow"/>
           <g class="ribbon__nodes" font-size="10">
-            <g><circle cx="40" cy="40" r="7"/><text x="56" y="44">Discovery · stakeholder intent</text></g>
+            <g><circle cx="40" cy="40" r="7"/><text x="56" y="44">Stakeholder intent</text></g>
             <g><circle cx="260" cy="100" r="7"/><text x="244" y="96" text-anchor="end">AS-IS · BPMN 2.0</text></g>
             <g><circle cx="260" cy="160" r="7"/><text x="278" y="164">Gap &amp; root cause</text></g>
             <g><circle cx="260" cy="220" r="7"/><text x="244" y="216" text-anchor="end">TO-BE · requirements</text></g>
-            <g><circle cx="380" cy="268" r="7"/><text x="402" y="292" text-anchor="end">Acceptance · measured effect</text></g>
+            <g><circle cx="380" cy="268" r="7"/><text x="402" y="292" text-anchor="end">Acceptance · measured result</text></g>
           </g>
         </svg>
         <footer>GxP discipline applied to product work: traceable, reviewable, testable.</footer>
@@ -690,11 +672,10 @@ input[type=checkbox]:focus-visible+.switch{outline:2px solid var(--accent2);outl
           <h3>Education &amp; languages</h3>
           <ul class="ticks">
             <li><b>MSc Applied AI</b> (09.04.02 Information Systems &amp; Technologies), UrFU with Netology — 2025–2027, in progress</li>
-            <li><b>Integrated professional retraining for MSc students, IRIT-RTF UrFU — IT Project Manager</b> («Руководитель проектов в области информационных технологий»), taken alongside the degree</li>
+            <li><b>Integrated professional retraining for MSc students, IRIT-RTF UrFU — IT Project Manager</b>, taken alongside the degree</li>
             <li><b>Professional retraining: Machine Learning &amp; Big Data Management</b> — Netology with UrFU, 2025–2027</li>
-            <li><b>Specialist, Biotechnology Engineering</b> — Tula State University, 2011–2015</li>
             <li><b>Professional retraining: translator (English)</b> — Tula State University, 2013–2016; fluent written and spoken English</li>
-            <li>Earlier internships: Unilever Rus — procurement and technical service, 2015–2016</li>
+            <li><b>Specialist, Biotechnology Engineering</b> — Tula State University, 2011–2015</li>
           </ul>
           <div class="tags"><span>IT project management</span><span>PL-900</span><span>TRIZ 1/5</span><span>cLEAN 2star</span><span>Data Proficiency</span><span>cGMP auditing</span></div>
         </li>
@@ -718,41 +699,13 @@ input[type=checkbox]:focus-visible+.switch{outline:2px solid var(--accent2);outl
     </div>
   </section>
 
-  <section class="thesis" id="thesis">
-    <div class="thesis__card reveal">
+  <section class="research" id="thesis">
+    <div class="research__card reveal">
       <span class="chip chip--info">MSc THESIS · IN PROGRESS</span>
-      <h2>A local question-answering system over a personal archive, with a voice interface, built on open models</h2>
-      <p>One person, one machine, no cloud. Years of voice recordings, documents, scans and notes stay on the user's own computer; the system answers questions about them and always shows where the answer came from — the minute of a recording or the page of a document. When the archive holds no evidence, it says <b>“not found”</b> instead of inventing an answer. Offline end to end: nothing is uploaded, nothing is rented, nothing is paid per request.</p>
-
-      <div class="thesis__grid">
-        <div class="panelbox">
-          <h3>Pipeline — select a stage</h3>
-          <div class="flow" id="thesisFlow" role="group" aria-label="Pipeline stages"></div>
-          <div class="flow__detail" id="thesisDetail" role="status" aria-live="polite"></div>
-        </div>
-
-        <div class="panelbox">
-          <h3>How the benefit will be proved</h3>
-          <ul class="eval">
-            <li><b>Transcription</b><span>Word error rate on an hour of recordings transcribed manually as ground truth</span></li>
-            <li><b>Retrieval</b><span>Share of 100 questions where the right fragment appears in the top five results</span></li>
-            <li><b>Faithfulness</b><span>Share of claims in 50 answers supported by the cited fragment; plus 30 unanswerable questions where refusal is the correct behaviour</span></li>
-            <li><b>Cost of waiting</b><span>Seconds from question to answer, peak GPU memory</span></li>
-            <li><b>Human benefit</b><span>5–10 participants solve the same tasks manually and with the system; time compared</span></li>
-            <li><b>Baselines</b><span>Keyword-only search, and plain chunk retrieval without addresses or verification — so each component's contribution is visible</span></li>
-          </ul>
-          <div class="cases">
-            <div class="case"><b>“When did I talk about this?”</b><span>Push the microphone, ask, release. A short answer plus three source cards: date, minute, one line of text. Click a card and the recording plays from that exact point.</span></div>
-            <div class="case"><b>“Collect everything I have on this topic”</b><span>One question across all file types: a scan, a voice note, a text note — each claim with its own page or minute, and an honest gap where nothing supports it.</span></div>
-          </div>
-          <div class="bounds">
-            <span>No cloud</span><span>Single user</span><span>Push-to-talk, never always-on</span><span>No mobile client</span><span>No video frame analysis</span><span>Corpus never published</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="tags"><span>Local ASR</span><span>OCR</span><span>Unified addressable index</span><span>Hybrid retrieval</span><span>Small local LLM</span><span>Citation verification</span><span>Local TTS</span><span>Privacy by design</span></div>
-      <p class="mono tiny" style="margin-top:14px">Three screens: Ask · Source (player with the highlighted segment, or page with the highlighted passage) · Archive (folders, processing progress, disk usage, filters by type and period). Repository private by design; architecture and evaluation details on request.</p>
+      <h2>A local question-answering system over a personal archive, with a voice interface</h2>
+      <p>Years of voice recordings, documents and scans stay on the user's own machine: open models transcribe and index them, and the system answers questions with a pointer to the exact minute of a recording or page of a document. When the archive holds no evidence, it answers “not found” instead of inventing one. Fully offline, on a single computer — nothing is uploaded and nothing is paid per request.</p>
+      <div class="tags"><span>Local ASR</span><span>OCR</span><span>Unified addressable index</span><span>Hybrid retrieval</span><span>Local LLM</span><span>Citation verification</span><span>Privacy by design</span></div>
+      <p class="mono tiny" style="margin-top:14px">Repository private by design; the corpus is personal and is never published. Architecture and evaluation details on request.</p>
     </div>
   </section>
 
@@ -950,15 +903,6 @@ var MODELS = [
   { name:'SeasonalNaive', rmse:.4751, mae:.3375, mape:4.91, smape:4.75, c:'--violet',  p:'wave' }
 ];
 
-var THESIS_STEPS = [
-  { t:'Folders → text', d:'Audio is transcribed with minute-and-second timestamps, documents are read as they are, scans and photos go through text recognition. Everything becomes text with an address.' },
-  { t:'One addressable index', d:'A single table of contents for the whole archive: every chunk of text carries its address — the file plus the minute, or the file plus the page. Audio and documents are searched together, not separately.' },
-  { t:'Hybrid retrieval', d:'First exact words, then meaning; the two result sets are merged. Exact names are found as reliably as ideas the user once described in their own words.' },
-  { t:'Answer from evidence only', d:'A small local language model receives only the retrieved chunks and writes the answer, attaching an address to every claim it makes.' },
-  { t:'Verification and refusal', d:'A claim that the cited chunk does not support is not shown. If nothing was retrieved, the system refuses to answer instead of guessing.' },
-  { t:'Screen and voice', d:'Push-to-talk in, text and optional spoken answer out. Open a source card and the recording plays from that minute, or the document opens at that page with the passage highlighted.' }
-];
-
 /* ── navigation ── */
 var nav = $('#nav'), navLinks = $('#navLinks'), burger = $('#burger');
 var links = $$('#navLinks a'), progress = $('#progress'), secs = $$('section[data-sec]');
@@ -1014,26 +958,6 @@ function toast(msg) {
   clearTimeout(toastTimer);
   toastTimer = setTimeout(function () { toastEl.classList.remove('is-on'); }, 2600);
 }
-
-/* ── thesis pipeline ── */
-var flowEl = $('#thesisFlow'), detailEl = $('#thesisDetail');
-flowEl.innerHTML = THESIS_STEPS.map(function (s, i) {
-  return '<button type="button" class="flow__btn' + (i === 0 ? ' is-on' : '') + '" data-step="' + i + '" aria-pressed="' + (i === 0) + '"><i>' + String(i + 1).padStart(2, '0') + '</i><span>' + s.t + '</span></button>';
-}).join('');
-function showStep(i) {
-  var s = THESIS_STEPS[i];
-  detailEl.innerHTML = '<b>' + s.t + '</b>' + s.d;
-  $$('.flow__btn', flowEl).forEach(function (b) {
-    var on = Number(b.dataset.step) === i;
-    b.classList.toggle('is-on', on);
-    b.setAttribute('aria-pressed', String(on));
-  });
-}
-flowEl.addEventListener('click', function (e) {
-  var b = e.target.closest('.flow__btn');
-  if (b) showStep(Number(b.dataset.step));
-});
-showStep(0);
 
 /* ── work ── */
 var cardsEl = $('#cards'), emptyEl = $('#empty'), qEl = $('#q'), sortEl = $('#sort');
