@@ -1,1 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Analyst — Process &amp; Requirements · GxP / CSV · Applied AI</title>
+<meta name="description" content="Portfolio of a business analyst: requirements engineering, BPMN 2.0 process analysis, GxP computerized system validation, and applied AI. Selected projects, measured results, experience.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#03121a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2303121a'/%3E%3Cpath d='M6 22c4 0 5-12 9-12s5 12 11 12' fill='none' stroke='%2312d3bd' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='11' r='2.5' fill='%23b8f24a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
+<div class="bg" aria-hidden="true">
+  <div class="bg__mesh"></div>
+  <div class="bg__aurora"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+  <div class="bg__grain"></div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="nav__progress"><i id="progress"></i></div>
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="Overview">
+      <svg viewBox="0 0 34 34" width="34" height="34" aria-hidden="true">
+        <rect x="1" y="1" width="32" height="32" rx="9" fill="none" stroke="var(--line)" stroke-width="1.5"/>
+        <path d="M6 23c4.5 0 5.5-13 10-13s5.5 13 12 13" fill="none" stroke="var(--teal)" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="25" cy="11" r="2.6" fill="var(--lime)"/>
+      </svg>
+      <span class="brand__txt"><b>Process &amp; Requirements</b><em>Business Analyst · GxP · Applied AI</em></span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Sections">
+      <a href="#top" data-nav="top">Overview</a>
+      <a href="#lab" data-nav="lab">Forecast&nbsp;Lab</a>
+      <a href="#work" data-nav="work">Work</a>
+      <a href="#results" data-nav="results">Results</a>
+      <a href="#experience" data-nav="experience">Experience</a>
+      <a href="#capabilities" data-nav="capabilities">Capabilities</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+
+    <div class="nav__act">
+      <a class="btn btn--ghost nav__cv" href="#work">Selected work</a>
+      <a class="btn btn--solid" href="https://www.linkedin.com/in/dmitrii-kadakin" target="_blank" rel="noopener noreferrer">LinkedIn<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M9 3H4.5M9 3v4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+      <button class="nav__burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle sections menu"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="hero" id="top" data-sec="top">
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow reveal" style="--d:0ms"><i class="dot"></i>Portfolio · remote from Russia · MSK / CET overlap</p>
+        <h1 class="reveal" style="--d:70ms">I turn regulated processes into <span class="grad">requirements that ship</span> — and measure the effect in money.</h1>
+        <p class="lede reveal" style="--d:140ms">Business analyst with <b>7.5 years</b> in GMP-regulated pharmaceutical manufacturing and <b>3 years</b> of IT business analysis in e-commerce logistics and retail IT. Requirements → BPMN 2.0 → user stories → acceptance criteria → measured outcome. MSc in Applied AI in progress.</p>
+
+        <div class="hero__cta reveal" style="--d:210ms">
+          <a class="btn btn--solid btn--lg" href="#work">Explore the work</a>
+          <a class="btn btn--ghost btn--lg" href="#lab">Open Forecast Lab</a>
+        </div>
+
+        <dl class="hero__stats reveal" style="--d:280ms">
+          <div><dt>EBITDA loss prevented</dt><dd>≈51.8<span>M ₽ / year</span></dd></div>
+          <div><dt>Manual operations cut</dt><dd>95<span>%</span></dd></div>
+          <div><dt>Batch prep time</dt><dd>14→6<span>hours</span></dd></div>
+          <div><dt>Models benchmarked</dt><dd>11<span>+ 3 anomaly methods</span></dd></div>
+        </dl>
+      </div>
+
+      <aside class="hero__panel reveal" style="--d:200ms" aria-label="Process ribbon">
+        <header><span class="mono">PROCESS RIBBON</span><span class="chip chip--ok">AS-IS → TO-BE</span></header>
+        <svg class="ribbon" viewBox="0 0 420 300" role="img" aria-label="From verbal concept to validated requirements: discovery, AS-IS model, gap analysis, TO-BE model, requirements, acceptance, measured effect">
+          <defs>
+            <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="var(--teal)"/><stop offset=".5" stop-color="var(--cyan)"/><stop offset="1" stop-color="var(--magenta)"/>
+            </linearGradient>
+            <filter id="rsoft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+          </defs>
+          <path id="ribbonPath" d="M40 40 C 150 40 150 100 260 100 S 370 160 260 160 S 150 220 260 220 S 380 260 380 268" fill="none" stroke="url(#rg)" stroke-width="16" stroke-linecap="round" opacity=".22" filter="url(#rsoft)"/>
+          <path d="M40 40 C 150 40 150 100 260 100 S 370 160 260 160 S 150 220 260 220 S 380 260 380 268" fill="none" stroke="url(#rg)" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 9" class="ribbon__flow"/>
+          <g class="ribbon__nodes" font-size="10.5">
+            <g><circle cx="40" cy="40" r="7"/><text x="56" y="44">Discovery · stakeholder intent</text></g>
+            <g><circle cx="260" cy="100" r="7"/><text x="150" y="86">AS-IS · BPMN 2.0</text></g>
+            <g><circle cx="260" cy="160" r="7"/><text x="278" y="164">Gap &amp; root cause</text></g>
+            <g><circle cx="260" cy="220" r="7"/><text x="120" y="206">TO-BE · requirements</text></g>
+            <g><circle cx="380" cy="268" r="7"/><text x="238" y="288">Acceptance · measured effect</text></g>
+          </g>
+        </svg>
+        <footer class="mono">GxP discipline applied to product work: traceable, reviewable, testable.</footer>
+      </aside>
+    </div>
+    <div class="hero__marquee" aria-hidden="true"><div id="marquee"></div></div>
+  </section>
+
+  <!-- ══════════ FORECAST LAB ══════════ -->
+  <section class="lab" id="lab" data-sec="lab">
+    <div class="sec__head">
+      <p class="eyebrow"><i class="dot"></i>Interactive · steer the analysis</p>
+      <h2>Forecast Lab</h2>
+      <p class="sec__lede">A live sandbox in the shape of my coursework: a daily-seasonal water-quality series, a 24-step horizon, rolling-origin validation and four forecasting strategies. Move any control — the chart, the residuals and the error metrics recompute immediately. <b>Synthetic data and illustrative models.</b> The real measured coursework results are in <a href="#results">Results</a>.</p>
+    </div>
+
+    <div class="lab__shell">
+      <div class="lab__stage">
+        <div class="lab__bar">
+          <div class="lab__legend" id="labLegend"></div>
+          <div class="lab__hover mono" id="labHover">hover the chart to inspect a point</div>
+        </div>
+        <div class="lab__canvas" id="labWrap">
+          <canvas id="labCanvas" role="img" aria-label="Time series chart: observed history, held-out actual continuation, model forecast with uncertainty band and flagged anomalies"></canvas>
+          <noscript><p class="noscript">The interactive chart needs JavaScript. All measured results remain readable in the Results table below.</p></noscript>
+        </div>
+        <div class="lab__read" id="labRead"></div>
+      </div>
+
+      <form class="rail" id="rail" aria-label="Forecast controls">
+        <header class="rail__head"><span class="mono">CONTROL RAIL</span><span class="rail__hint">live</span></header>
+
+        <label class="ctl"><span>Model</span>
+          <select id="cModel">
+            <option value="naive">Seasonal naive (baseline)</option>
+            <option value="stat">Seasonal profile + trend</option>
+            <option value="ml">Lag regression (ridge)</option>
+            <option value="ensemble" selected>Blend of statistical + ML</option>
+          </select>
+        </label>
+
+        <label class="ctl"><span>Horizon <b id="vHorizon">24</b> h</span><input id="cHorizon" type="range" min="6" max="48" step="1" value="24"></label>
+        <label class="ctl"><span>History <b id="vHours">336</b> h</span><input id="cHours" type="range" min="168" max="672" step="24" value="336"></label>
+        <label class="ctl"><span>Daily amplitude <b id="vAmp">1.10</b></span><input id="cAmp" type="range" min="0.2" max="2.4" step="0.05" value="1.1"></label>
+        <label class="ctl"><span>Noise <b id="vNoise">0.28</b></span><input id="cNoise" type="range" min="0.02" max="0.9" step="0.01" value="0.28"></label>
+        <label class="ctl"><span>Drift <b id="vTrend">0.02</b> / day</span><input id="cTrend" type="range" min="-0.3" max="0.3" step="0.01" value="0.02"></label>
+        <label class="ctl"><span>CV windows <b id="vWin">3</b></span><input id="cWin" type="range" min="1" max="5" step="1" value="3"></label>
+        <label class="ctl"><span>Anomaly threshold <b id="vAnom">2.6</b> × MAD</span><input id="cAnom" type="range" min="1.5" max="5" step="0.1" value="2.6"></label>
+        <label class="ctl"><span>Blend weight <b id="vSmooth">0.35</b> → ML</span><input id="cSmooth" type="range" min="0" max="1" step="0.05" value="0.35"></label>
+        <label class="ctl"><span>Reveal speed <b id="vSpeed">1.0</b>×</span><input id="cSpeed" type="range" min="0.2" max="3" step="0.1" value="1"></label>
+
+        <label class="ctl ctl--row"><span>Grid &amp; guides</span><input id="cGrid" type="checkbox" checked><i class="switch"></i></label>
+        <label class="ctl ctl--row"><span>Anomaly markers</span><input id="cAnomShow" type="checkbox" checked><i class="switch"></i></label>
+
+        <label class="ctl"><span>Palette</span>
+          <select id="cTheme">
+            <option value="assay" selected>Assay · petrol &amp; lime</option>
+            <option value="cleanroom">Cleanroom · blue &amp; amber</option>
+            <option value="culture">Culture · magenta &amp; violet</option>
+            <option value="paper">Paper · light clinical</option>
+          </select>
+        </label>
+
+        <label class="ctl"><span>Seed</span>
+          <div class="stepper"><button type="button" id="seedDown" aria-label="Previous seed">−</button><output id="vSeed" class="mono">20260424</output><button type="button" id="seedUp" aria-label="Next seed">+</button></div>
+        </label>
+
+        <div class="rail__acts">
+          <button type="button" class="btn btn--solid" id="btnRandom">Randomize</button>
+          <button type="button" class="btn btn--ghost" id="btnReset">Reset</button>
+          <button type="button" class="btn btn--ghost" id="btnCsv">Export CSV</button>
+          <button type="button" class="btn btn--ghost" id="btnSvg">Download SVG</button>
+        </div>
+        <p class="rail__note mono">Saved locally · nothing leaves your browser.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ══════════ WORK ══════════ -->
+  <section class="work" id="work" data-sec="work">
+    <div class="sec__head">
+      <p class="eyebrow"><i class="dot"></i>Selected work</p>
+      <h2>Projects, with the contribution stated plainly</h2>
+      <p class="sec__lede">Product prototypes, analytical work and team projects. Every card states what I actually did, what the artefact is, and where it stops being production-grade. Team repositories belong to teammates and are linked, never copied.</p>
+    </div>
+
+    <div class="toolbar" role="search">
+      <div class="toolbar__filters" id="filters" role="group" aria-label="Filter by kind">
+        <button class="pill is-on" data-filter="all">All <b id="nAll">0</b></button>
+        <button class="pill" data-filter="product">Product &amp; AI <b id="nProduct">0</b></button>
+        <button class="pill" data-filter="data">ML &amp; data <b id="nData">0</b></button>
+        <button class="pill" data-filter="team">Team projects <b id="nTeam">0</b></button>
+        <button class="pill" data-filter="learning">Coursework <b id="nLearning">0</b></button>
+      </div>
+      <div class="toolbar__right">
+        <label class="search"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Search stack, domain, role…" aria-label="Search projects"></label>
+        <label class="sortlab"><span class="mono">SORT</span>
+          <select id="sort" aria-label="Sort projects">
+            <option value="impact">Strongest first</option>
+            <option value="recent">Most recent</option>
+            <option value="az">A → Z</option>
+          </select>
+        </label>
+        <button class="btn btn--ghost btn--sm" id="saveView">Save view</button>
+      </div>
+    </div>
+
+    <div class="cards" id="cards"></div>
+    <p class="empty" id="empty" hidden>Nothing matches that filter. <button class="linklike" id="clearFilters">Clear filters</button></p>
+    <noscript>
+      <ul class="noscript-list">
+        <li><b>AI Trip Planner — first working prototype.</b> Sole author of the prototype stage: FastAPI backend, React frontend, YandexGPT chat assistant, 2GIS map and walking routes, greedy stop ordering.</li>
+        <li><b>Dissolved oxygen forecasting.</b> 11 models compared on identical rolling-origin windows; AutoARIMA chosen for the pipeline.</li>
+        <li><b>Fraud detection with XAI and an LLM layer.</b> Initiator; first pass through the staged assignments across all four roles.</li>
+        <li><b>Telegram speech sentiment service.</b> ASR model selection and server-side recognition, EDA, end-to-end testing.</li>
+        <li><b>Regional career-guidance platform.</b> UX research and systems analysis in a cross-functional team.</li>
+        <li><b>Python OOP and Django coursework.</b> Yandex Practicum fundamentals.</li>
+      </ul>
+    </noscript>
+  </section>
+
+  <!-- ══════════ RESULTS ══════════ -->
+  <section class="results" id="results" data-sec="results">
+    <div class="sec__head">
+      <p class="eyebrow"><i class="dot"></i>Measured · not simulated</p>
+      <h2>Real coursework results, and the decision behind them</h2>
+      <p class="sec__lede">Dissolved oxygen, 24-hour horizon, public Brisbane water-quality dataset resampled to hourly means, last 2 000 observations (~83 days). Every model trained and scored on identical rolling-origin windows (<span class="mono">n_windows=3, step_size=24</span>).</p>
+    </div>
+
+    <div class="results__grid">
+      <div class="results__chart">
+        <div class="metricbar" id="metricbar" role="group" aria-label="Choose metric">
+          <button class="pill is-on" data-metric="rmse">RMSE</button>
+          <button class="pill" data-metric="mae">MAE</button>
+          <button class="pill" data-metric="mape">MAPE %</button>
+          <button class="pill" data-metric="smape">sMAPE %</button>
+        </div>
+        <div id="barChart" class="barchart"></div>
+        <p class="mono tiny">Lower is better. Patterns and direct labels keep the six series separable without relying on colour alone.</p>
+      </div>
+
+      <div class="results__side">
+        <div class="decision">
+          <span class="chip chip--warn">DECISION</span>
+          <h3>AutoARIMA shipped — not the top scorer</h3>
+          <p>RandomForest scored best on raw accuracy (RMSE 0.381). The pipeline uses AutoARIMA (0.471) because it is stable and interpretable, and it avoids recursive lag-based forecasting, which accumulates error across a 24-step horizon.</p>
+          <ul class="ticks">
+            <li>Held-out RMSE <b>0.4709</b> · MAE <b>0.3340</b> · MAPE <b>≈4.8%</b></li>
+            <li>Daily cycle reproduced without divergence over 24 steps</li>
+            <li>Inference under <b>1 second</b> on CPU</li>
+            <li>Anomaly screen: Isolation Forest at 5% contamination gave a plausible outlier share</li>
+          </ul>
+        </div>
+        <table class="tbl">
+          <caption class="mono">MODEL COMPARISON · SOURCE: COURSEWORK REPORT</caption>
+          <thead><tr><th>Model</th><th>RMSE</th><th>MAE</th><th>MAPE %</th><th>sMAPE %</th></tr></thead>
+          <tbody>
+            <tr><th>RandomForest</th><td>0.3813</td><td>0.2968</td><td>4.21</td><td>4.17</td></tr>
+            <tr><th>XGBoost</th><td>0.4147</td><td>0.3116</td><td>4.49</td><td>4.42</td></tr>
+            <tr><th>CNN1D</th><td>0.4310</td><td>0.3427</td><td>4.88</td><td>4.83</td></tr>
+            <tr><th>LightGBM</th><td>0.4396</td><td>0.3153</td><td>4.58</td><td>4.45</td></tr>
+            <tr class="is-pick"><th>AutoARIMA <span class="chip chip--ok">chosen</span></th><td>0.4709</td><td>0.3340</td><td>4.85</td><td>4.69</td></tr>
+            <tr><th>SeasonalNaive</th><td>0.4751</td><td>0.3375</td><td>4.91</td><td>4.75</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ EXPERIENCE ══════════ -->
+  <section class="exp" id="experience" data-sec="experience">
+    <div class="sec__head">
+      <p class="eyebrow"><i class="dot"></i>Experience</p>
+      <h2>Where the discipline comes from</h2>
+    </div>
+    <div class="exp__grid">
+      <aside class="exp__sticky">
+        <p class="lede">Seven and a half years of GMP manufacturing taught me the habit that product teams pay for: nothing is “done” until it is specified, traceable, reviewed and its effect is measured.</p>
+        <div class="audit">
+          <span class="mono">AUDIT TRAIL</span>
+          <ol>
+            <li><b>Elicit</b> — stakeholder intent, constraints, data sources</li>
+            <li><b>Model</b> — AS-IS / TO-BE in BPMN 2.0</li>
+            <li><b>Specify</b> — URS / FS, user stories, acceptance criteria</li>
+            <li><b>Verify</b> — IQ / OQ / PQ, UAT, data-integrity checks</li>
+            <li><b>Review</b> — periodic review, change control, KPI effect</li>
+          </ol>
+        </div>
+      </aside>
+
+      <ol class="timeline">
+        <li class="tl reveal">
+          <div class="tl__meta"><span class="mono">3 YEARS · IT BUSINESS ANALYSIS</span><span class="chip">E-commerce logistics</span></div>
+          <h3>Ozon — logistics quality</h3>
+          <p>Requirements and process analysis for cargo handling quality: unscanned cargo, cross-dock stagnation, inbound planning.</p>
+          <ul class="ticks">
+            <li>Prevented <b>≈51.8 M ₽</b> of annual EBITDA loss by automating unscanned-cargo handling — <b>−95%</b> manual cases</li>
+            <li>Found a systemic planning gap of <b>~8 days</b> and quantified exposure above <b>500 M ₽ / month</b>; requirements and roadmap handed to development</li>
+            <li>Stuck cross-dock cargo <b>−79%</b>, its GMV <b>−80%</b>; inbound volume <b>+61%</b></li>
+          </ul>
+          <div class="tags"><span>Requirements</span><span>BPMN 2.0</span><span>SQL</span><span>ClickHouse</span><span>Power BI</span><span>A/B</span></div>
+        </li>
+
+        <li class="tl reveal">
+          <div class="tl__meta"><span class="mono">IT BUSINESS ANALYSIS</span><span class="chip">Retail IT</span></div>
+          <h3>Globit — retail systems</h3>
+          <p>Business analysis for retail IT: process modelling, functional specifications, acceptance criteria and coordination between business owners and delivery.</p>
+          <div class="tags"><span>AS-IS / TO-BE</span><span>User stories</span><span>UAT</span><span>Backlog</span></div>
+        </li>
+
+        <li class="tl reveal">
+          <div class="tl__meta"><span class="mono">7.5 YEARS · GMP PHARMA</span><span class="chip chip--ok">Regulated</span></div>
+          <h3>Novo Nordisk — process engineering, quality &amp; compliance</h3>
+          <p>Computerized system validation for laboratory and process-control systems; superuser of LIMS and PEMS; experienced user of MES (PAS-X), Veeva Vault, TIMS and SAP.</p>
+          <ul class="ticks">
+            <li>Authored and executed <b>URS / FS</b> and <b>IQ / OQ / PQ</b> for laboratory and process-control computerized systems</li>
+            <li>Data integrity (<b>ALCOA+</b>), audit-trail and e-signature checks under <b>EU GMP Annex 11 / 21 CFR Part 11</b>; periodic review and change control</li>
+            <li>Batch preparation <b>14 → 6 hours</b>; validated freezer capacity <b>doubled without CAPEX</b></li>
+            <li>Digitised SOPs and logbooks: <b>−50%</b> logbook records with no quality impact</li>
+            <li>Trained <b>13 colleagues</b> on a corporate AI assistant; built a <b>~30-prompt</b> library</li>
+          </ul>
+          <div class="tags"><span>CSV</span><span>GAMP 5 (participation)</span><span>ALCOA+</span><span>Annex 11</span><span>Part 11</span><span>LIMS</span><span>PEMS</span><span>PAS-X</span></div>
+        </li>
+
+        <li class="tl reveal">
+          <div class="tl__meta"><span class="mono">EDUCATION</span><span class="chip chip--info">In progress</span></div>
+          <h3>MSc Applied AI · engineering background · languages</h3>
+          <ul class="ticks">
+            <li><b>MSc Applied AI</b> — in progress, expected 2027</li>
+            <li><b>Specialist, Biotechnology Engineering</b></li>
+            <li><b>Professional retraining: English translator</b> — fluent written and spoken English</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ══════════ CAPABILITIES ══════════ -->
+  <section class="caps" id="capabilities" data-sec="capabilities">
+    <div class="sec__head">
+      <p class="eyebrow"><i class="dot"></i>Capabilities</p>
+      <h2>What I can be handed</h2>
+    </div>
+    <div class="caps__grid" id="caps"></div>
+  </section>
+
+  <!-- ══════════ RESEARCH ══════════ -->
+  <section class="research">
+    <div class="research__card reveal">
+      <span class="chip chip--info">RESEARCH IN PROGRESS</span>
+      <h2>MSc thesis — retrieval-augmented generation over a private longitudinal audio corpus</h2>
+      <p>Local speech recognition, semantic indexing and retrieval-augmented generation over a personal archive, with attention to privacy and on-device processing. The repository is private by design; the corpus is personal and is never published. Architecture and evaluation details on request.</p>
+      <div class="tags"><span>RAG</span><span>ASR</span><span>Vector search</span><span>Local LLM</span><span>Privacy by design</span></div>
+    </div>
+  </section>
+
+  <!-- ══════════ CONTACT ══════════ -->
+  <section class="contact" id="contact" data-sec="contact">
+    <div class="contact__card">
+      <div>
+        <p class="eyebrow"><i class="dot"></i>Contact</p>
+        <h2>Open to remote business &amp; process analyst roles</h2>
+        <p class="lede">Product companies, integrators, pharma and life sciences. Based in Russia, remote; employment or contractor engagement via EOR; working-day overlap with MSK and CET. Fluent English (qualified translator).</p>
+        <div class="contact__acts">
+          <a class="btn btn--solid btn--lg" href="https://www.linkedin.com/in/dmitrii-kadakin" target="_blank" rel="noopener noreferrer">Message on LinkedIn</a>
+          <button class="btn btn--ghost btn--lg" id="copyLink">Copy LinkedIn link</button>
+          <a class="btn btn--ghost btn--lg" href="https://github.com/Ad1ferous" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+        </div>
+      </div>
+      <ul class="contact__facts mono">
+        <li><span>Format</span><b>Remote · hybrid by agreement</b></li>
+        <li><span>Engagement</span><b>Employment · contractor via EOR</b></li>
+        <li><span>Time zone</span><b>UTC+3 · CET overlap</b></li>
+        <li><span>Languages</span><b>Russian native · English fluent</b></li>
+        <li><span>Channels</span><b>LinkedIn only — no personal contacts published</b></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__in">
+    <p class="mono">PRIVACY — This site is pseudonymous by design and marked <b>noindex</b>. No phone, email, address or date of birth is published. No employer documents, client data or internal screenshots are reproduced; outcomes are aggregate. Team code is linked, never republished.</p>
+    <p class="mono">Built as a static site · no trackers · no third-party requests · <span id="year"></span></p>
+  </div>
+</footer>
+
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer__scrim" data-close></div>
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="dTitle" tabindex="-1">
+    <header class="drawer__head">
+      <div><span class="mono" id="dKind"></span><h2 id="dTitle"></h2></div>
+      <button class="iconbtn" id="dClose" aria-label="Close details" data-close>✕</button>
+    </header>
+    <div class="drawer__body" id="dBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
